@@ -1,16 +1,21 @@
 # NH dynamicdatadump discovery report
 
-Generated 2026-12-03T00:28:56+00:00 (offline rebuild from data/raw)
+Generated 2026-12-04T03:11:53+00:00
 
-_Offline rebuild: files read from data/raw._
+## Directory index
 
-_Files last pulled from the General Court: 2026-11-29T10:24:12+00:00._
+- /house/aboutthehouse/houseRules.pdf
+- /misc/ADAnotice3.pdf
+- /misc/General%20Court%20Harassment%20Policy%20and%20Addendum-1%202020.pdf
+- /misc/State House Complex Public Conduct Policy 2023.pdf
+
+_Files last pulled from the General Court: 2026-12-04T03:11:53+00:00._
 
 ## LSRs.txt
 
 one row per legislative service request / bill in the current session
 
-- bytes: 435,828; rows: 1,387; sha256: bc0c75f61412410c
+- bytes: 437,215; rows: 1,387; sha256: e757d1bc603529d8
 - field-count histogram: 39: 1387
 
 
@@ -81,8 +86,8 @@ one row per legislative service request / bill in the current session
 [21]=S10
 [22]=S10
 [23]=1/29/2026 12:00:00 AM
-[24]=06
-[25]=04/09/2026
+[24]=30
+[25]=12/02/2026
 [26]=
 [27]=4/9/2026 12:00:00 AM
 [28]=0
@@ -102,7 +107,7 @@ one row per legislative service request / bill in the current session
 
 sponsor rows with bill-page document id and title
 
-- bytes: 1,010,937; rows: 7,039; sha256: 3cb6cd7c3a33b4a6
+- bytes: 1,018,041; rows: 7,039; sha256: 0e63dedad3246f01
 - field-count histogram: 8: 6963, 1: 76
 
 
@@ -132,8 +137,8 @@ sponsor rows with bill-page document id and title
 
 docket actions (one row per action)
 
-- bytes: 3,221,439; rows: 25,512; sha256: dde337f5f4d14d96
-- field-count histogram: 7: 25512
+- bytes: 3,253,707; rows: 25,564; sha256: b47bde83fd6de140
+- field-count histogram: 7: 25564
 
 
 ```
@@ -160,7 +165,7 @@ docket actions (one row per action)
 
 sponsors in sequence, with prime flag
 
-- bytes: 165,340; rows: 8,571; sha256: e9d228409d6c9487
+- bytes: 173,911; rows: 8,571; sha256: 7da63ad21aafdd6d
 - field-count histogram: 5: 8571
 
 
@@ -184,7 +189,7 @@ sponsors in sequence, with prime flag
 
 legislator roster
 
-- bytes: 42,929; rows: 406; sha256: 9bc7f014aae323f0
+- bytes: 43,335; rows: 406; sha256: 106587cf1bd5e6cd
 - field-count histogram: 15: 406
 
 
@@ -228,7 +233,7 @@ legislator roster
 
 roll-call tallies
 
-- bytes: 68,713; rows: 419; sha256: 6917b2611045f174
+- bytes: 69,132; rows: 419; sha256: 20c2d8199341dc25
 - field-count histogram: 15: 419
 
 
@@ -272,7 +277,7 @@ roll-call tallies
 
 per-legislator roll-call votes
 
-- bytes: 4,843,173; rows: 131,199; sha256: 9aafbda262373e8d
+- bytes: 4,974,372; rows: 131,199; sha256: bd4a5f68107b9e03
 - field-count histogram: 8: 131199
 
 
@@ -302,7 +307,7 @@ per-legislator roll-call votes
 
 committee codes and names
 
-- bytes: 2,466; rows: 55; sha256: dba3b08bf1374fa4
+- bytes: 2,521; rows: 55; sha256: 732dc6ef24153ec9
 - field-count histogram: 3: 55
 
 
@@ -338,9 +343,9 @@ Session years: {'2026': 1387}
 
 ## Parse: Docket.txt
 
-{"lines": 25512, "records": 25512, "expected_fields": 7, "joined": 0, "irregular": 0}
+{"lines": 25564, "records": 25564, "expected_fields": 7, "joined": 0, "irregular": 0}
 
-Session years: {'2025': 9812, '2026': 15700}
+Session years: {'2025': 9812, '2026': 15752}
 
 
 ### Most common docket action patterns
@@ -447,4 +452,4 @@ Distinct vote values: {'Not Voting/Excused': 10878, 'Yea': 61325, 'Presiding': 3
 ## Emitted data/nh_bills_2025.json: 847 bills; {"killed": 402, "law": 305, "died_on_table": 69, "veto_sustained": 12, "nonconcurred": 19, "conference_failed": 11, "passed_chamber": 26, "unknown": 2, "enrolled": 1}
 
 
-## Emitted data/nh_bills_2026.json: 1387 bills; {"killed": 544, "passed_chamber": 17, "in_committee": 77, "died_on_table": 61, "tabled": 52, "law": 337, "interim_study": 215, "conference_failed": 23, "veto_sustained": 25, "nonconcurred": 23, "recommitted": 2, "returned_to_house": 3, "veto_overridden": 7, "unknown": 1}
+## Emitted data/nh_bills_2026.json: 1387 bills; {"killed": 596, "passed_chamber": 17, "in_committee": 77, "died_on_table": 61, "law": 337, "interim_study": 215, "conference_failed": 23, "veto_sustained": 25, "nonconcurred": 23, "recommitted": 2, "returned_to_house": 3, "veto_overridden": 7, "unknown": 1}

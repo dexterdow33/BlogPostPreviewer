@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T00:28:56+00:00",
-  "fetched_at": "2026-11-29T10:24:12+00:00",
-  "as_of": "2026-12-03",
+  "generated_at": "2026-12-04T03:11:53+00:00",
+  "fetched_at": "2026-12-04T03:11:53+00:00",
+  "as_of": "2026-12-04",
   "sessions": [
     {
       "session": "2025",
@@ -21,10 +21,10 @@
       "bills": 1387,
       "with_title": 1387,
       "by_group": {
-        "killed": 654,
+        "killed": 706,
         "process": 97,
-        "parked": 267,
         "law": 344,
+        "parked": 215,
         "vetoed": 25
       }
     }
