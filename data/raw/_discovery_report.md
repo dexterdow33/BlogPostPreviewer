@@ -1,6 +1,6 @@
 # NH dynamicdatadump discovery report
 
-Generated 2026-12-12T16:54:20+00:00 (offline rebuild from data/raw)
+Generated 2026-12-13T15:59:18+00:00 (offline rebuild from data/raw)
 
 _Offline rebuild: files read from data/raw._
 
