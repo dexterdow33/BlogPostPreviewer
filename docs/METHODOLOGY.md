@@ -75,6 +75,24 @@ roster entries for members the current file no longer lists, marked
 district. Member IDs carry over between terms. A former member who shares a
 chamber, last name and district with a current member is left out.
 
+## 2025 titles and sponsors
+
+The dump never carried 2025 titles or sponsors while this tracker existed.
+`scripts/backfill_session_pages.py` (run nightly by
+`.github/workflows/nh-backfill.yml` until done) reads each 2025 bill's page
+in the General Court's bill status system,
+`https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=<lsr>&sy=2025&sortoption=&txtsessionyear=2025&txtbillnumber=<bill id>`,
+only between 9 p.m. and 6 a.m. Eastern, one request every 3.5 seconds. It
+takes the bill title and the sponsor list (name, chamber, district, party,
+prime sponsor) and keeps everything else from the docket file. A page is used
+only when its heading matches the bill number. Sponsors are matched to roster
+IDs by the House member link where there is one, otherwise by chamber,
+district and last name; a sponsor with no single match keeps the name and
+party shown on the page and no ID. Parsed pages are saved in
+`data/raw/backfill_2025.json`; unmatched sponsors and bills still missing a
+title are listed in `data/raw/_backfill_2025_report.md`. Each backfilled bill
+carries `"title_source": "bill_status_page"`.
+
 ## Courtesy to the source
 
 The General Court asks automated clients to stay off the site between 6

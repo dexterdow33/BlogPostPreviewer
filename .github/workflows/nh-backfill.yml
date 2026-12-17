@@ -1,0 +1,51 @@
+name: NH bill tracker 2025 backfill
+
+# One-time job: reads each 2025 bill's page in the General Court's bill status system and fills
+# in titles and sponsors that the data dump no longer carries (scripts/backfill_session_pages.py).
+# Runs only inside the General Court's 9 p.m.-6 a.m. Eastern window, about 3.5 seconds between
+# requests, up to 45 minutes a night. Progress is saved in data/raw/backfill_2025.json, so each
+# night continues where the last stopped. Once every page is saved the job finds nothing to do;
+# delete this file then.
+
+on:
+  schedule:
+    - cron: "41 3 * * *"   # 22:41 EST / 23:41 EDT
+    - cron: "41 6 * * *"   # 01:41 EST, in case the first slot started late or ran out of time
+  workflow_dispatch:
+    inputs:
+      session:
+        description: "Session year to backfill"
+        default: "2025"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  # Same group as the nightly refresh, so the two never write data/ at the same time.
+  group: nh-bills-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read bill pages and merge
+        run: python scripts/backfill_session_pages.py --session "${{ github.event.inputs.session || '2025' }}" --out data --limit 700 --delay 3.5 --minutes 45
+      - name: Report
+        if: always()
+        run: cat data/raw/_backfill_*_report.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "data: 2025 titles and sponsors from bill pages $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push origin HEAD:"${{ github.ref_name }}"
