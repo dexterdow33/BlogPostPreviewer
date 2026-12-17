@@ -1,53 +1,58 @@
 # NH dynamicdatadump discovery report
 
-Generated 2026-12-15T21:41:15+00:00 (offline rebuild from data/raw)
+Generated 2026-12-17T08:27:15+00:00
 
-_Offline rebuild: files read from data/raw._
+## Directory index
 
-_Files last pulled from the General Court: 2026-12-06T10:23:06+00:00._
+- /house/aboutthehouse/houseRules.pdf
+- /misc/ADAnotice3.pdf
+- /misc/General%20Court%20Harassment%20Policy%20and%20Addendum-1%202020.pdf
+- /misc/State House Complex Public Conduct Policy 2023.pdf
+
+_Files last pulled from the General Court: 2026-12-17T08:27:15+00:00._
 
 ## LSRs.txt
 
 one row per legislative service request / bill in the current session
 
-- bytes: 435,828; rows: 1,387; sha256: f068a658d93c94b5
-- field-count histogram: 39: 1387
+- bytes: 13,287; rows: 59; sha256: d8a735bb9389a90b
+- field-count histogram: 39: 59
 
 
 ```
-[0]=2026
-[1]=0001
-[2]=relative to the transfer of state-owned real property to municipalities.
-[3]=H
-[4]=1
+[0]=2027
+[1]=0283
+[2]=relative to threats or bribes to coaches, officials, and student-athletes related to the outcome of or performance in a sporting event.
+[3]=S
+[4]=2
 [5]=0
-[6]=0
+[6]=1
 [7]=0
-[8]=25-0001
-[9]=HB  0561
-[10]=HB561
+[8]=27-0283
+[9]=SB  0018
+[10]=SB18
 [11]=
-[12]=MUN
-[13]=H20
-[14]=H20
-[15]=1/9/2025 12:00:00 AM
-[16]=07
+[12]=CCP
+[13]=
+[14]=
+[15]=
+[16]=
 [17]=
-[18]=3/20/2025 12:00:00 AM
-[19]=1/7/2026 12:00:00 AM
+[18]=
+[19]=
 [20]=0
-[21]=
-[22]=
-[23]=
-[24]=
-[25]=
+[21]=S10
+[22]=S10
+[23]=1/6/2027 12:00:00 AM
+[24]=02
+[25]=12/09/2026
 [26]=
 [27]=
 [28]=0
-[29]=02
-[30]=H20
-[31]=2/4/2025 10:00:00 AM
-[32]=LOB Room 201
+[29]=03
+[30]=S10
+[31]=
+[32]=
 [33]=
 [34]=
 [35]=
@@ -57,39 +62,39 @@ one row per legislative service request / bill in the current session
 ```
 
 ```
-[0]=2026
-[1]=0010
-[2]=allowing alternative treatment centers to operate for-profit.
-[3]=H
-[4]=1
+[0]=2027
+[1]=0304
+[2]=relative to appeals of suspensions or revocations of hotel operator licenses.
+[3]=S
+[4]=2
 [5]=0
-[6]=1
+[6]=0
 [7]=0
-[8]=25-0010
-[9]=HB  0054
-[10]=HB54
+[8]=27-0304
+[9]=SB  0025
+[10]=SB25
 [11]=
-[12]=PMH
-[13]=H09
-[14]=H34
-[15]=1/8/2025 12:00:00 AM
-[16]=10
+[12]=TAS
+[13]=
+[14]=
+[15]=
+[16]=
 [17]=
-[18]=3/6/2025 12:00:00 AM
-[19]=1/7/2026 12:00:00 AM
+[18]=
+[19]=
 [20]=0
-[21]=S10
-[22]=S10
-[23]=1/29/2026 12:00:00 AM
-[24]=30
-[25]=12/02/2026
+[21]=S06
+[22]=S06
+[23]=1/6/2027 12:00:00 AM
+[24]=02
+[25]=12/09/2026
 [26]=
-[27]=4/9/2026 12:00:00 AM
+[27]=
 [28]=0
 [29]=03
-[30]=S10
-[31]=2/17/2026 1:40:00 PM
-[32]=SH Room 100
+[30]=S06
+[31]=
+[32]=
 [33]=
 [34]=
 [35]=
@@ -102,80 +107,80 @@ one row per legislative service request / bill in the current session
 
 sponsor rows with bill-page document id and title
 
-- bytes: 1,010,937; rows: 7,039; sha256: 3cb6cd7c3a33b4a6
-- field-count histogram: 8: 6963, 1: 76
+- bytes: 395,612; rows: 2,972; sha256: fce2b51cdf312ba1
+- field-count histogram: 8: 2930, 1: 42
 
 
 ```
-[0]=26-2001
-[1]=944
-[2]=1190
-[3]=2026
-[4]=Sponsor
-[5]=SB416
+[0]=27-0001
+[1]=8613
+[2]=1
+[3]=2027
+[4]=Prime
+[5]=
 [6]=H
-[7]=relative to the pooling and sharing of tips among tipped employees.
+[7]=relative to required Holocaust and genocide study requirements for an adequate public education.
 ```
 
 ```
-[0]=26-2001
-[1]=8747
-[2]=1190
-[3]=2026
+[0]=27-0002
+[1]=10600
+[2]=2
+[3]=2027
 [4]=Sponsor
-[5]=SB416
+[5]=
 [6]=S
-[7]=relative to the pooling and sharing of tips among tipped employees.
+[7]=establishing a temporary moratorium on data centers. 
 ```
 
 ## Docket.txt
 
 docket actions (one row per action)
 
-- bytes: 3,228,143; rows: 25,564; sha256: 2eac7c490ce1c86a
-- field-count histogram: 7: 25564
+- bytes: 9,142; rows: 67; sha256: 2ab1d09ca204e7a6
+- field-count histogram: 7: 67
 
 
 ```
-[0]=2025
-[1]=0173
-[2]=12/4/2024 10:44:26 AM
-[3]=SR1
-[4]=S
-[5]=Introduced and Adopted, VV; 12/04/2024;  SJ 1
-[6]=12/4/2024 10:44:26 AM
-```
-
-```
-[0]=2025
-[1]=0174
-[2]=12/4/2024 10:44:54 AM
+[0]=2027
+[1]=0336
+[2]=12/2/2026 12:19:38 PM
 [3]=SR2
 [4]=S
-[5]=Introduced and Adopted, VV; 12/04/2024;  SJ 1
-[6]=12/4/2024 10:44:54 AM
+[5]=Introduced and Adopted, VV; 12/02/2026;  SJ 1
+[6]=12/2/2026 12:19:38 PM
+```
+
+```
+[0]=2027
+[1]=0337
+[2]=12/2/2026 12:19:45 PM
+[3]=SR3
+[4]=S
+[5]=Introduced and Adopted, VV; 12/02/2026;  SJ 1
+[6]=12/2/2026 12:19:45 PM
 ```
 
 ## LsrSponsors.txt
 
 sponsors in sequence, with prime flag
 
-- bytes: 165,340; rows: 8,571; sha256: e9d228409d6c9487
-- field-count histogram: 5: 8571
+- bytes: 42,329; rows: 2,149; sha256: 67442d7f8f7ffc77
+- field-count histogram: 5: 2149
 
 
 ```
-[0]=2026
-[1]=2111
-[2]=3
+[0]=2027
+[1]=675
+[2]=5
 [3]=35
 [4]=0
 ```
 
 ```
-[0]=2026
-[1]=2051
-[2]=4
+[0]=2027
+[1]=1149
+[2]=5
 [3]=35
 [4]=0
 ```
@@ -184,126 +189,108 @@ sponsors in sequence, with prime flag
 
 legislator roster
 
-- bytes: 42,929; rows: 406; sha256: 9bc7f014aae323f0
-- field-count histogram: 15: 406
+- bytes: 25,193; rows: 237; sha256: a0587c156ef25793
+- field-count histogram: 15: 237
 
 
 ```
-[0]=11332
-[1]=Mannion
-[2]=Tim
-[3]=E
+[0]=678
+[1]=Bixby
+[2]=Peter
+[3]=W
 [4]=H
-[5]=3084
-[6]=6
-[7]=1
-[8]=R
+[5]=4077
+[6]=9
+[7]=13
+[8]=D
 [9]=State House-House Member Mail
 [10]=107 North Main Street
 [11]=Concord
 [12]=NH
 [13]=03301
-[14]=Tim.Mannion@gc.nh.gov
+[14]=Peter.Bixby@gc.nh.gov
 ```
 
 ```
-[0]=11461
-[1]=Reardon
-[2]=Tara
-[3]=
-[4]=S
-[5]=
-[6]=7
-[7]=15
+[0]=679
+[1]=Booras
+[2]=Efstathia
+[3]=S
+[4]=H
+[5]=5035
+[6]=6
+[7]=8
 [8]=D
-[9]=
-[10]=
-[11]=
+[9]=State House-House Member Mail
+[10]=107 North Main Street
+[11]=Concord
 [12]=NH
-[13]=
-[14]=Tara.Reardon@gc.nh.gov
+[13]=03301
+[14]=Efstathia.Booras@gc.nh.gov
 ```
 
 ## RollCallSummary.txt
 
 roll-call tallies
 
-- bytes: 68,713; rows: 419; sha256: 6917b2611045f174
-- field-count histogram: 15: 419
+- bytes: 264; rows: 1; sha256: 955911ee30da6b1b
+- field-count histogram: 15: 1
 
 
 ```
-[0]=2026
-[1]=H
+[0]=2027
+[1]=S
 [2]=1
-[3]=1/7/2026 10:15:33 AM
-[4]=
-[5]=321
-[6]=2
-[7]=34
-[8]=38
+[3]=12/2/2026 12:00:00 AM
+[4]=SR1
+[5]=15
+[6]=8
+[7]=23
+[8]=0
 [9]=
 [10]=
-[11]=Call of the Roll
-[12]=
+[11]=Proposed Amendment to Senate Rule 3-3
+[12]= RESOLVED, that the Rules of the 2025-2026 Session be adopted as the Rules of the 2027-2028 Session, with the changes which have been provid
 [13]=
-[14]=
-```
-
-```
-[0]=2026
-[1]=H
-[2]=2
-[3]=1/7/2026 10:25:50 AM
-[4]=
-[5]=57
-[6]=280
-[7]=20
-[8]=38
-[9]=
-[10]=
-[11]=Rules Suspension
-[12]=
-[13]=
-[14]=
+[14]=12/3/2026 4:18:32 PM
 ```
 
 ## RollCallHistory.txt
 
 per-legislator roll-call votes
 
-- bytes: 4,843,173; rows: 131,199; sha256: 9aafbda262373e8d
-- field-count histogram: 8: 131199
+- bytes: 1,232; rows: 24; sha256: 0a34f08d608cc8f8
+- field-count histogram: 8: 24
 
 
 ```
-[0]=2026
-[1]=H
+[0]=2027
+[1]=S
 [2]=1
-[3]=332247
-[4]=960
-[5]=
-[6]=Not Voting/Excused
-[7]=
+[3]=209076
+[4]=35
+[5]=SR1
+[6]=Nay
+[7]=12/3/2026 4:18:32 PM
 ```
 
 ```
-[0]=2026
-[1]=H
+[0]=2027
+[1]=S
 [2]=1
-[3]=368423
-[4]=411
-[5]=
+[3]=209091
+[4]=43
+[5]=SR1
 [6]=Yea
-[7]=
+[7]=12/3/2026 4:18:32 PM
 ```
 
 ## Committees.txt
 
 committee codes and names
 
-- bytes: 2,466; rows: 55; sha256: dba3b08bf1374fa4
-- field-count histogram: 3: 55
+- bytes: 2,552; rows: 56; sha256: 8ae7100c50d49548
+- field-count histogram: 3: 56
 
 
 ```
@@ -321,130 +308,65 @@ committee codes and names
 
 ## Parse: legislators.txt
 
-{"lines": 406, "records": 406, "expected_fields": 15, "joined": 0, "irregular": 0}
+{"lines": 237, "records": 237, "expected_fields": 15, "joined": 0, "irregular": 0}
 
 
 ## Parse: LSRs.txt
 
-{"lines": 1387, "records": 1387, "expected_fields": 39, "joined": 0, "irregular": 0}
+{"lines": 59, "records": 59, "expected_fields": 39, "joined": 0, "irregular": 0}
 
-Session years: {'2026': 1387}
+Session years: {'2027': 59}
 
 
 ## Parse: LsrsOnly.txt
 
-{"lines": 7039, "records": 6963, "expected_fields": 8, "joined": 76, "irregular": 0}
+{"lines": 2972, "records": 2930, "expected_fields": 8, "joined": 37, "irregular": 0}
 
 
 ## Parse: Docket.txt
 
-{"lines": 25564, "records": 25564, "expected_fields": 7, "joined": 0, "irregular": 0}
+{"lines": 67, "records": 67, "expected_fields": 7, "joined": 0, "irregular": 0}
 
-Session years: {'2025': 9812, '2026': 15752}
+Session years: {'2027': 67}
 
 
 ### Most common docket action patterns
 
 ```
-   940  Executive Session: <date> <n>:<n> am GP <n>
-   682  Enrolled Adopted, VV, (In recess <date>); SJ <n>
-   658  Enrolled (in recess of) <date> HJ <n> P. <n>
-   632  Public Hearing: <date> <n>:<n> am GP <n>
-   578  Inexpedient to Legislate: MA VV <date> HJ <n> P. <n>
-   503  Hearing: <date>, Room <n>, SH, <n>:<n> am; SC <n>
-   503  Committee Report: Inexpedient to Legislate <date> (Vote <n>-<n>; CC) HC <n> P. <n>
-   486  Executive Session: <date> <n>:<n> am LOB <n>-<n>
-   461  Committee Amendment <amend>, AA, VV; <date>; SJ <n>
-   459  Amendment <amend>: AA VV <date> HJ <n> P. <n>
-   423  Public Hearing: <date> <n>:<n> pm GP <n>
-   401  Ought to Pass with Amendment<amend>: MA VV <date> HJ <n> P. <n>
-   398  Public Hearing: <date> <n>:<n> am LOB <n>-<n>
-   384  Committee Report: Ought to Pass, <date>; Vote <n>-<n>; CC; SC <n>
-   380  Ought to Pass: MA, VV; OT3rdg; <date>; SJ <n>
-   378  Ought to Pass with Amendment <amend>, MA, VV; OT3rdg; <date>; SJ <n>
-   366  Committee Report: Ought to Pass with Amendment <amend>, <date>; Vote <n>-<n>; CC; SC <n>
-   366  Minority Committee Report: Inexpedient to Legislate
-   366  Executive Session: <date> <n>:<n> pm GP <n>
-   357  Ought to Pass: MA VV <date> HJ <n> P. <n>
-   353  Public Hearing: <date> <n>:<n> pm LOB <n>-<n>
-   310  Hearing: <date>, Room <n>, SH, <n>:<n> pm; SC <n>
-   257  Executive Session: <date> <n>:<n> pm LOB <n>-<n>
-   254  Full Committee Work Session: <date> <n>:<n> am GP <n>
-   236  Committee Report: Ought to Pass <date> (Vote <n>-<n>; CC) HC <n> P. <n>
-   236  Majority Committee Report: Inexpedient to Legislate <date> (Vote <n>-<n>; RC) HC <n> P. <n>
-   214  Minority Committee Report: Ought to Pass
-   203  Signed by the Governor on <date>; Chapter <n>; Effective <date>
-   202  Introduced <date> and Referred to Judiciary; SJ <n>
-   201  Signed by Governor Ayotte <date>; Chapter <n>; eff. <date>
-   180  Committee Report: Ought to Pass with Amendment <amend> <date> (Vote <n>-<n>; CC) HC <n> P. <n>
-   175  Introduced <date> and Referred to Executive Departments and Administration; SJ <n>
-   166  Hearing: <date>, Room <n>, LOB, <n>:<n> am; SC <n>
-   164  Retained in Committee
-   152  Introduced <date> and Referred to Election Law and Municipal Affairs; SJ <n>
-   141  Introduced <date> and Referred to Health and Human Services; SJ <n>
-   141  Majority Committee Report: Ought to Pass with Amendment <amend> <date> (Vote <n>-<n>; RC) HC <n> P. <n>
-   139  Inexpedient to Legislate, MA, VV === BILL KILLED ===; <date>; SJ <n>
-   138  Subcommittee Work Session: <date> <n>:<n> am GP <n>
-   137  Committee Report: Ought to Pass, <date>, Vote <n>-<n>; SC <n>
-   136  Committee Report: Ought to Pass with Amendment <amend>, <date>, Vote <n>-<n>; SC <n>
-   136  Majority Committee Report: Ought to Pass <date> (Vote <n>-<n>; RC) HC <n> P. <n>
-   134  Introduced <date> and Referred to Commerce; SJ <n>
-   130  Died on Table, Session ended <date> HJ <n>
-   127  Referred to Finance <date> HJ <n> P. <n>
-   123  Full Committee Work Session: <date> <n>:<n> am LOB <n>-<n>
-   118  Ought to Pass with Amendment<amend>: MA RC <n>-<n> <date> HJ <n> P. <n>
-   115  Introduced <date> and Referred to Energy and Natural Resources; SJ <n>
-   113  Introduced <date> and Referred to Education; SJ <n>
-   113  Executive Session: <date> <n>:<n> am LOB <n>
-   112  Introduced <date> and referred to Criminal Justice and Public Safety HJ <n> P. <n>
-   111  Introduced <date> and referred to Municipal and County Government HJ <n> P. <n>
-   109  Public Hearing: <date> <n>:<n> am LOB <n>
-   103  Refer to Interim Study, MA, VV; <date>; SJ <n>
-   102  Introduced <date> and referred to Education Policy and Administration HJ <n> P. <n>
-   102  Refer for Interim Study: MA VV <date> HJ <n> P. <n>
-   101  Committee Report: Referred to Interim Study, <date>; Vote <n>-<n>; CC; SC <n>
-    97  Subcommittee Work Session: <date> <n>:<n> am LOB <n>-<n>
-    96  Introduced <date> and referred to Judiciary HJ <n> P. <n>
-    94  Hearing: <date>, Room <n>-<n>, SH, <n>:<n> am; SC <n>
-    93  Introduced <date> and referred to Election Law HJ <n> P. <n>
-    93  Committee Report: Ought to Pass with Amendment <amend> (NT) <date> (Vote <n>-<n>; CC) HC <n> P. <n>
-    93  Committee Report: Refer for Interim Study <date> (Vote <n>-<n>; CC) HC <n> P. <n>
-    88  Introduced <date> and referred to Executive Departments and Administration HJ <n> P. <n>
-    82  Signed by Governor Ayotte <date>; Chapter <n>; eff.<date>
-    81  Amendment <amend> (NT): AA VV <date> HJ <n> P. <n>
-    77  Introduced (in recess of) <date> and referred to Executive Departments and Administration HJ <n> P. <n>
-    76  Ought to Pass with Amendment<amend>: MA DV <n>-<n> <date> HJ <n> P. <n>
-    76  Full Committee Work Session: <date> <n>:<n> pm GP <n>
-    75  Public Hearing: <date> <n>:<n> pm LOB <n>
-    75  Executive Session: <date> <n>:<n> pm LOB <n>
-    75  Minority Committee Report: Ought to Pass with Amendment <amend>
-    73  Committee Report: Inexpedient to Legislate; Vote <n>-<n>; CC; <date>; SC <n>
-    71  Committee Report: Ought to Pass <date> (Vote <n>-<n>; CC)
-    70  Introduced <date> and referred to Housing HJ <n> P. <n>
-    69  Committee Report: Inexpedient to Legislate, <date>, Vote <n>-<n>; SC <n>
-    69  Inexpedient to Legislate: MA RC <n>-<n> <date> HJ <n> P. <n>
-    69  Ought to Pass with Amendment <amend>, MA, VV; Refer to Finance Rule <n>-<n>; <date>; SJ <n>
-    69  HB <n> was Removed from the Consent Calendar; <date>; SJ <n>
-    68  Introduced <date> and referred to Commerce and Consumer Affairs HJ <n> P. <n>
+    10  To Be Introduced <date> and Referred to Executive Departments and Administration; SJ <n>
+     9  To Be Introduced <date> and Referred to Judiciary; SJ <n>
+     7  To Be Introduced <date> and Referred to Health and Human Services; SJ <n>
+     7  To Be Introduced <date> and Referred to Commerce; SJ <n>
+     6  To Be Introduced <date> and Referred to Election Law and Municipal Affairs; SJ <n>
+     5  Introduced and Adopted VV <date> HJ <n> P. <n>
+     5  To Be Introduced <date> and Referred to Finance; SJ <n>
+     4  Introduced and Adopted, VV; <date>; SJ <n>
+     3  To Be Introduced <date> and Referred to Energy and Natural Resources; SJ <n>
+     3  To Be Introduced <date> and Referred to Ways and Means; SJ <n>
+     1  Introduced, <date>; SJ <n>
+     1  Sen. Abbas Moved to divide the Question with the First Vote on the proposed amendment to Senate Rule <n>-<n> and the Second Vote on the adop
+     1  Proposed Amendment to Senate Rule <n>-<n>; Adopted; RC 15Y-8N, <date>; SJ <n>
+     1  Adoption of the Rules of the <n>-<n> Session as the Rules of the <n>-<n> Session and the remainder of the proposed amendment to the Senate R
+     1  The Chair ruled the Question Divisible; <date>; SJ <n>
+     1  To Be Introduced <date> and Referred to Housing and Childcare; SJ <n>
+     1  To Be Introduced <date> and Referred to Education; SJ <n>
+     1  To Be Introduced <date> and Referred to Transportation; SJ <n>
 ```
 
 
 ## Parse: LsrSponsors.txt
 
-{"lines": 8571, "records": 8571, "expected_fields": 5, "joined": 0, "irregular": 0}
+{"lines": 2149, "records": 2149, "expected_fields": 5, "joined": 0, "irregular": 0}
 
 
 ## Parse: RollCallSummary.txt
 
-{"lines": 419, "records": 419, "expected_fields": 15, "joined": 0, "irregular": 0}
+{"lines": 1, "records": 1, "expected_fields": 15, "joined": 0, "irregular": 0}
 
 
 ## Parse: RollCallHistory.txt
 
-Distinct vote values: {'Not Voting/Excused': 10878, 'Yea': 61325, 'Presiding': 325, 'Not Voting/Not Excused': 6876, 'Nay': 51794, '': 1}
+Distinct vote values: {'Nay': 8, 'Yea': 15, '': 1}
 
 
-## Emitted data/nh_bills_2025.json: 847 bills; {"killed": 402, "law": 305, "died_on_table": 69, "veto_sustained": 12, "nonconcurred": 19, "conference_failed": 11, "passed_chamber": 26, "unknown": 2, "enrolled": 1}
-
-
-## Emitted data/nh_bills_2026.json: 1387 bills; {"killed": 596, "passed_chamber": 17, "in_committee": 77, "died_on_table": 61, "law": 337, "interim_study": 215, "conference_failed": 23, "veto_sustained": 25, "nonconcurred": 23, "recommitted": 2, "returned_to_house": 3, "veto_overridden": 7, "unknown": 1}
+## Emitted data/nh_bills_2027.json: 63 bills; {"in_committee": 53, "passed_chamber": 9, "unknown": 1}
