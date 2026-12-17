@@ -59,6 +59,22 @@ bare LSR number: HB 561, filed as LSR 25-0001, appears in 2026 rows as
 The 2025 file in this tracker is therefore rebuilt from docket rows alone
 and has no titles or sponsors; the page says so on a banner.
 
+## Archived sessions
+
+The dump drops a session when the General Court rolls over to the next one;
+the pull of December 17, 2026 held 2027 files only. The build never
+replaces a saved `nh_bills_<session>.json` with a rebuild that has fewer than
+half as many titled bills, and it keeps every saved session file listed in
+`index.json` with `"archived": true` and the date that copy was built. An
+archived file is the last full copy pulled while the session was in the dump
+(2025 and 2026: built December 15, 2026 from files pulled December 6, 2026).
+
+`legislators.json` keeps vote statistics for archived sessions and keeps
+roster entries for members the current file no longer lists, marked
+`"carried_over": true`, so sponsors of archived bills still show chamber and
+district. Member IDs carry over between terms. A former member who shares a
+chamber, last name and district with a current member is left out.
+
 ## Courtesy to the source
 
 The General Court asks automated clients to stay off the site between 6

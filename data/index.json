@@ -1,8 +1,39 @@
 {
-  "generated_at": "2026-12-17T08:27:15+00:00",
+  "generated_at": "2026-12-17T17:27:19+00:00",
   "fetched_at": "2026-12-17T08:27:15+00:00",
   "as_of": "2026-12-17",
   "sessions": [
+    {
+      "session": "2025",
+      "file": "nh_bills_2025.json",
+      "bills": 847,
+      "with_title": 0,
+      "by_group": {
+        "killed": 501,
+        "law": 305,
+        "vetoed": 12,
+        "process": 29
+      },
+      "archived": true,
+      "as_of": "2026-12-15",
+      "fetched_at": "2026-12-06T10:23:06+00:00"
+    },
+    {
+      "session": "2026",
+      "file": "nh_bills_2026.json",
+      "bills": 1387,
+      "with_title": 1387,
+      "by_group": {
+        "killed": 706,
+        "process": 97,
+        "law": 344,
+        "parked": 215,
+        "vetoed": 25
+      },
+      "archived": true,
+      "as_of": "2026-12-15",
+      "fetched_at": "2026-12-06T10:23:06+00:00"
+    },
     {
       "session": "2027",
       "file": "nh_bills_2027.json",

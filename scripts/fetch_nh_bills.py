@@ -736,6 +736,17 @@ def main() -> int:
         # the URL patterns are documented in docs/METHODOLOGY.md.
 
     # ---- emit -------------------------------------------------------------------------------
+    # The General Court's dump carries only the current session. When it rolls over to a new
+    # biennium, the old session drops out of the files (or survives as docket rows with no titles
+    # or sponsors). A session file already on disk is therefore never replaced by a thinner rebuild:
+    # it stays as an archived copy and keeps its place in index.json.
+    def read_prev(session: str) -> dict | None:
+        p = os.path.join(out_dir, f"nh_bills_{session}.json")
+        try:
+            return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+        except (OSError, ValueError):
+            return None
+
     emitted = []
     for session in wanted:
         sb = [b for b in bills.values() if b["session"] == session]
@@ -743,6 +754,12 @@ def main() -> int:
             continue
         sb.sort(key=lambda b: (bill_prefix(b["bill_id"]) or "ZZ", int(re.sub(r"\D", "", b["bill_id"]) or 0), int(b["lsr"]) if b["lsr"].isdigit() else 0))
         titled = sum(1 for b in sb if b["title"])
+        prev = read_prev(session)
+        prev_titled = ((prev or {}).get("counts") or {}).get("with_title", 0) or 0
+        if prev and prev_titled and titled < prev_titled * 0.5:
+            report.append(f"\n## Kept archived {session}: rebuild had {titled} titled bills of {len(sb)}; the saved copy has {prev_titled}.\n")
+            print(f"  {session}: rebuild is thinner than the saved copy ({titled} vs {prev_titled} titled bills); keeping the saved copy", flush=True)
+            continue
         note = ""
         if titled < len(sb) * 0.5:
             note = ("Prior-session bills rebuilt from the docket file alone. The General Court's current data dump does not carry titles or "
@@ -773,12 +790,45 @@ def main() -> int:
         emitted.append({"session": session, "file": os.path.basename(path), "bills": len(sb), "with_title": titled, "by_group": payload["counts"]["by_group"]})
         report.append(f"\n## Emitted {path}: {len(sb)} bills; {json.dumps(payload['counts']['by_status'])}\n")
 
-    leg_out = []
+    # Sessions with a saved file that this run did not rebuild stay listed, marked archived.
+    built = {e["session"] for e in emitted}
+    for fn in sorted(os.listdir(out_dir)):
+        m = re.fullmatch(r"nh_bills_(\d{4})\.json", fn)
+        if not m or m.group(1) in built:
+            continue
+        prev = read_prev(m.group(1))
+        if not prev or not prev.get("bills"):
+            continue
+        c = prev.get("counts") or {}
+        emitted.append({"session": m.group(1), "file": fn, "bills": c.get("bills", len(prev["bills"])),
+                        "with_title": c.get("with_title", sum(1 for b in prev["bills"] if b.get("title"))),
+                        "by_group": c.get("by_group", {}), "archived": True, "as_of": prev.get("as_of"), "fetched_at": prev.get("fetched_at")})
+        report.append(f"\n## Archived {fn}: not in the current dump; saved copy as of {prev.get('as_of')} kept.\n")
+    emitted.sort(key=lambda e: e["session"])
+
+    # legislators.json: keep vote stats for sessions this run did not rebuild, and keep roster
+    # entries for members the current file no longer lists, so archived sessions still show each
+    # sponsor's chamber and district. Member IDs carry over between terms, so a returning member
+    # is never listed twice.
+    prev_leg = {}
+    try:
+        prev_leg = json.load(open(os.path.join(out_dir, "legislators.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    new_sessions = {k.split("|", 1)[0] for k in leg_stats}
+    leg_out = [r for r in (prev_leg.get("stats") or []) if r.get("session") not in new_sessions and r.get("session") not in built]
     for k, st_ in leg_stats.items():
         session, emp = k.split("|", 1)
         row = dict(leg_ref(emp)); row["session"] = session; row.update(st_)
         leg_out.append(row)
     roster = {emp: {kk: vv for kk, vv in leg.items() if kk != "email"} for emp, leg in legislators.items()}
+    # A former member who shares a chamber, last name and district with a current member is left
+    # out, so nothing that matches seats by name and district can pick the wrong person.
+    seat_key = lambda l: (l.get("body"), (l.get("last") or "").lower(), l.get("county_code"), l.get("district"))
+    current_seats = {seat_key(l) for l in roster.values()}
+    for emp, leg in (prev_leg.get("roster") or {}).items():
+        if emp not in roster and seat_key(leg) not in current_seats:
+            roster[emp] = dict(leg, carried_over=True)
     json.dump({"generated_at": now.isoformat(timespec="seconds"), "roster": roster, "county_codes_inferred": COUNTY_CODES, "stats": leg_out},
               open(os.path.join(out_dir, "legislators.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     old = os.path.join(out_dir, "legislator_votes.json")
@@ -789,7 +839,7 @@ def main() -> int:
     write_report(raw_dir, report)
     print("\n" + "=" * 78 + "\nDISCOVERY REPORT\n" + "=" * 78 + "\n" + "\n".join(report))
     print(json.dumps(emitted, indent=2))
-    if not emitted:
+    if not built:
         print("FATAL: no bills built", file=sys.stderr)
         return 2
     return 0
