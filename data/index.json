@@ -7,7 +7,7 @@
       "session": "2025",
       "file": "nh_bills_2025.json",
       "bills": 847,
-      "with_title": 0,
+      "with_title": 700,
       "by_group": {
         "killed": 501,
         "law": 305,
