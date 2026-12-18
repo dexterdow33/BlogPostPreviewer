@@ -1,13 +1,8 @@
 # NH dynamicdatadump discovery report
 
-Generated 2026-12-18T08:15:22+00:00
+Generated 2026-12-18T12:32:43+00:00 (offline rebuild from data/raw)
 
-## Directory index
-
-- /house/aboutthehouse/houseRules.pdf
-- /misc/ADAnotice3.pdf
-- /misc/General%20Court%20Harassment%20Policy%20and%20Addendum-1%202020.pdf
-- /misc/State House Complex Public Conduct Policy 2023.pdf
+_Offline rebuild: files read from data/raw._
 
 _Files last pulled from the General Court: 2026-12-18T08:15:22+00:00._
 
@@ -15,7 +10,7 @@ _Files last pulled from the General Court: 2026-12-18T08:15:22+00:00._
 
 one row per legislative service request / bill in the current session
 
-- bytes: 29,737; rows: 132; sha256: c8f3bcafa0fbe193
+- bytes: 29,605; rows: 132; sha256: 65c75dc4345f34fc
 - field-count histogram: 39: 132
 
 
@@ -107,7 +102,7 @@ one row per legislative service request / bill in the current session
 
 sponsor rows with bill-page document id and title
 
-- bytes: 419,597; rows: 3,147; sha256: 5e705c555a0198ec
+- bytes: 416,447; rows: 3,147; sha256: 49f3b87153318780
 - field-count histogram: 8: 3105, 1: 42
 
 
@@ -137,7 +132,7 @@ sponsor rows with bill-page document id and title
 
 docket actions (one row per action)
 
-- bytes: 18,515; rows: 136; sha256: bc601b31948399bc
+- bytes: 18,379; rows: 136; sha256: 45d1e419c863f647
 - field-count histogram: 7: 136
 
 
@@ -165,7 +160,7 @@ docket actions (one row per action)
 
 sponsors in sequence, with prime flag
 
-- bytes: 46,571; rows: 2,362; sha256: 4615925e4abaf3e1
+- bytes: 44,209; rows: 2,362; sha256: eb6d6f40681be949
 - field-count histogram: 5: 2362
 
 
@@ -189,7 +184,7 @@ sponsors in sequence, with prime flag
 
 legislator roster
 
-- bytes: 25,193; rows: 237; sha256: a0587c156ef25793
+- bytes: 24,956; rows: 237; sha256: 9df69e7a6a7b62f8
 - field-count histogram: 15: 237
 
 
@@ -233,7 +228,7 @@ legislator roster
 
 roll-call tallies
 
-- bytes: 264; rows: 1; sha256: 955911ee30da6b1b
+- bytes: 263; rows: 1; sha256: 88a8fbf2b922403f
 - field-count histogram: 15: 1
 
 
@@ -259,7 +254,7 @@ roll-call tallies
 
 per-legislator roll-call votes
 
-- bytes: 1,232; rows: 24; sha256: 0a34f08d608cc8f8
+- bytes: 1,208; rows: 24; sha256: f5ae2387072c4e12
 - field-count histogram: 8: 24
 
 
@@ -289,7 +284,7 @@ per-legislator roll-call votes
 
 committee codes and names
 
-- bytes: 2,552; rows: 56; sha256: 8ae7100c50d49548
+- bytes: 2,496; rows: 56; sha256: 898c3486fbded01c
 - field-count histogram: 3: 56
 
 
