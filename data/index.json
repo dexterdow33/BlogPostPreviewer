@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T17:35:29+00:00",
-  "fetched_at": "2026-12-17T08:27:15+00:00",
-  "as_of": "2026-12-17",
+  "generated_at": "2026-12-18T08:15:22+00:00",
+  "fetched_at": "2026-12-18T08:15:22+00:00",
+  "as_of": "2026-12-18",
   "sessions": [
     {
       "session": "2025",
@@ -37,10 +37,10 @@
     {
       "session": "2027",
       "file": "nh_bills_2027.json",
-      "bills": 63,
-      "with_title": 63,
+      "bills": 132,
+      "with_title": 132,
       "by_group": {
-        "process": 63
+        "process": 132
       }
     }
   ],
