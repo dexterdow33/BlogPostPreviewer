@@ -1,15 +1,13 @@
 # Backfill report, 2025 session
 
-Run 2026-12-18T10:01:50+00:00.
+Run 2026-12-18T12:32:02+00:00.
 - bills in file: 847
 - pages saved: 700
 - bills with title: 700
-- sponsors not matched to a roster ID (shown by name and party only): 220
+- sponsors not matched to a roster ID (shown by name and party only): 163
 
-  - Rebecca Perkins Kwoka (Senate 21, D): 31 bills
   - Glenn Cordelli (House 7, R): 31 bills
   - Sheila Seidel (House 29, R): 27 bills
-  - Matt Sabourin dit Choinière (House 30, R): 24 bills
   - Suzanne Vail (House 6, D): 16 bills
   - Jaci Grote (House 24, D): 16 bills
   - Michael Vose (House 5, R): 15 bills
@@ -24,7 +22,6 @@ Run 2026-12-18T10:01:50+00:00.
   - Chuck Grassie (House 8, D): 2 bills
   - Donald Bouchard (House 24, D): 2 bills
   - Harry Bean (House 6, R): 2 bills
-  - Erica de Vries (House 29, D): 2 bills
   - Linda Massimilla (House 1, D): 1 bills
   - Thomas Oppel (House 9, D): 1 bills
   - Kate Murray (House 22, D): 1 bills

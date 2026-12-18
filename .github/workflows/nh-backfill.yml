@@ -9,8 +9,9 @@ name: NH bill tracker 2025 backfill
 
 on:
   schedule:
-    - cron: "41 3 * * *"   # 22:41 EST / 23:41 EDT
-    - cron: "41 6 * * *"   # 01:41 EST, in case the first slot started late or ran out of time
+    # Every hour from 22:41 to 05:41 EST. GitHub often starts scheduled runs late or skips
+    # them; the script fetches nothing outside the window and does nothing once complete.
+    - cron: "41 3-10 * * *"
   workflow_dispatch:
     inputs:
       session:
@@ -22,8 +23,8 @@ permissions:
   contents: write
 
 concurrency:
-  # Same group as the nightly refresh, so the two never write data/ at the same time.
-  group: nh-bills-${{ github.ref }}
+  # Its own group: the backfill and the nightly refresh write different files.
+  group: nh-backfill-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:

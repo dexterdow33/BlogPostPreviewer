@@ -146,8 +146,14 @@ def match_sponsor(sp: dict, roster: dict, by_seat: dict) -> str:
         if cand in roster and _norm(roster[cand].get("last", "")) == last:
             return cand
     body = "H" if sp["chamber"] == "House" else "S"
-    hits = by_seat.get((body, sp["district"], last), [])
-    return hits[0] if len(hits) == 1 else ""
+    toks = sp["name"].split()
+    # Try the last one, two and three words, for last names such as "Perkins Kwoka".
+    for n in (1, 2, 3):
+        if len(toks) > n or (n == 1 and toks):
+            hits = by_seat.get((body, sp["district"], _norm("".join(toks[-n:]))), [])
+            if len(hits) == 1:
+                return hits[0]
+    return ""
 
 
 # --------------------------------------------------------------------------- fetching
@@ -279,15 +285,8 @@ def main() -> int:
     payload["backfilled_at"] = now.isoformat(timespec="seconds")
     json.dump(payload, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
-    # Keep index.json in step with the file's title count.
-    ip = os.path.join(args.out, "index.json")
-    if os.path.exists(ip):
-        idx = json.load(open(ip, encoding="utf-8"))
-        for e in idx.get("sessions", []):
-            if str(e.get("session")) == s:
-                e["with_title"] = titled
-        json.dump(idx, open(ip, "w", encoding="utf-8"), indent=2)
-
+    # index.json is left to the nightly refresh, which reads this file's counts; the two jobs
+    # then never write the same file.
     rep = [f"# Backfill report, {s} session", "", f"Run {now.isoformat(timespec='seconds')}.",
            f"- bills in file: {len(payload['bills'])}", f"- pages saved: {len(pages)}", f"- bills with title: {titled}",
            f"- sponsors not matched to a roster ID (shown by name and party only): {sum(unmatched.values())}", ""]
