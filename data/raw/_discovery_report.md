@@ -1,51 +1,56 @@
 # NH dynamicdatadump discovery report
 
-Generated 2026-12-18T12:32:43+00:00 (offline rebuild from data/raw)
+Generated 2026-12-19T07:55:07+00:00
 
-_Offline rebuild: files read from data/raw._
+## Directory index
 
-_Files last pulled from the General Court: 2026-12-18T08:15:22+00:00._
+- /house/aboutthehouse/houseRules.pdf
+- /misc/ADAnotice3.pdf
+- /misc/General%20Court%20Harassment%20Policy%20and%20Addendum-1%202020.pdf
+- /misc/State House Complex Public Conduct Policy 2023.pdf
+
+_Files last pulled from the General Court: 2026-12-19T07:55:07+00:00._
 
 ## LSRs.txt
 
 one row per legislative service request / bill in the current session
 
-- bytes: 29,605; rows: 132; sha256: 65c75dc4345f34fc
+- bytes: 29,737; rows: 132; sha256: d3d0e8ce622e5229
 - field-count histogram: 39: 132
 
 
 ```
 [0]=2027
-[1]=0283
-[2]=relative to threats or bribes to coaches, officials, and student-athletes related to the outcome of or performance in a sporting event.
-[3]=S
-[4]=2
+[1]=0004
+[2]=increasing the percentage of revenue deposited in the education trust fund from the business profits tax.
+[3]=H
+[4]=1
 [5]=0
 [6]=1
 [7]=0
-[8]=27-0283
-[9]=SB  0018
-[10]=SB18
+[8]=27-0004
+[9]=HB  0118
+[10]=HB118
 [11]=
-[12]=CCP
-[13]=
-[14]=
-[15]=
-[16]=
+[12]=TAL
+[13]=H28
+[14]=H28
+[15]=1/6/2027 12:00:00 AM
+[16]=02
 [17]=
-[18]=
+[18]=3/18/2027 12:00:00 AM
 [19]=
 [20]=0
-[21]=S10
-[22]=S10
-[23]=1/6/2027 12:00:00 AM
-[24]=02
-[25]=12/09/2026
+[21]=
+[22]=
+[23]=
+[24]=
+[25]=
 [26]=
 [27]=
 [28]=0
-[29]=03
-[30]=S10
+[29]=02
+[30]=H28
 [31]=
 [32]=
 [33]=
@@ -58,36 +63,36 @@ one row per legislative service request / bill in the current session
 
 ```
 [0]=2027
-[1]=0304
-[2]=relative to appeals of suspensions or revocations of hotel operator licenses.
-[3]=S
-[4]=2
+[1]=0008
+[2]=relative to PFAS facility liability.
+[3]=H
+[4]=1
 [5]=0
-[6]=0
+[6]=1
 [7]=0
-[8]=27-0304
-[9]=SB  0025
-[10]=SB25
+[8]=27-0008
+[9]=HB  0119
+[10]=HB119
 [11]=
-[12]=TAS
-[13]=
-[14]=
-[15]=
-[16]=
+[12]=ENA
+[13]=H10
+[14]=H10
+[15]=1/6/2027 12:00:00 AM
+[16]=02
 [17]=
-[18]=
+[18]=3/18/2027 12:00:00 AM
 [19]=
 [20]=0
-[21]=S06
-[22]=S06
-[23]=1/6/2027 12:00:00 AM
-[24]=02
-[25]=12/09/2026
+[21]=
+[22]=
+[23]=
+[24]=
+[25]=
 [26]=
 [27]=
 [28]=0
-[29]=03
-[30]=S06
+[29]=02
+[30]=H10
 [31]=
 [32]=
 [33]=
@@ -102,8 +107,8 @@ one row per legislative service request / bill in the current session
 
 sponsor rows with bill-page document id and title
 
-- bytes: 416,447; rows: 3,147; sha256: 49f3b87153318780
-- field-count histogram: 8: 3105, 1: 42
+- bytes: 446,896; rows: 3,362; sha256: 94eac274aadfc09e
+- field-count histogram: 8: 3320, 1: 42
 
 
 ```
@@ -119,12 +124,12 @@ sponsor rows with bill-page document id and title
 
 ```
 [0]=27-0002
-[1]=10600
+[1]=9090
 [2]=2
 [3]=2027
 [4]=Sponsor
 [5]=
-[6]=S
+[6]=H
 [7]=establishing a temporary moratorium on data centers. 
 ```
 
@@ -132,7 +137,7 @@ sponsor rows with bill-page document id and title
 
 docket actions (one row per action)
 
-- bytes: 18,379; rows: 136; sha256: 45d1e419c863f647
+- bytes: 18,515; rows: 136; sha256: bc601b31948399bc
 - field-count histogram: 7: 136
 
 
@@ -160,22 +165,22 @@ docket actions (one row per action)
 
 sponsors in sequence, with prime flag
 
-- bytes: 44,209; rows: 2,362; sha256: eb6d6f40681be949
-- field-count histogram: 5: 2362
+- bytes: 51,324; rows: 2,601; sha256: 1105c44886bc65f6
+- field-count histogram: 5: 2601
 
 
 ```
 [0]=2027
-[1]=899
-[2]=6
+[1]=1149
+[2]=5
 [3]=35
 [4]=0
 ```
 
 ```
 [0]=2027
-[1]=586
-[2]=6
+[1]=264
+[2]=4
 [3]=35
 [4]=0
 ```
@@ -184,7 +189,7 @@ sponsors in sequence, with prime flag
 
 legislator roster
 
-- bytes: 24,956; rows: 237; sha256: 9df69e7a6a7b62f8
+- bytes: 25,193; rows: 237; sha256: a0587c156ef25793
 - field-count histogram: 15: 237
 
 
@@ -228,7 +233,7 @@ legislator roster
 
 roll-call tallies
 
-- bytes: 263; rows: 1; sha256: 88a8fbf2b922403f
+- bytes: 264; rows: 1; sha256: 955911ee30da6b1b
 - field-count histogram: 15: 1
 
 
@@ -254,7 +259,7 @@ roll-call tallies
 
 per-legislator roll-call votes
 
-- bytes: 1,208; rows: 24; sha256: f5ae2387072c4e12
+- bytes: 1,232; rows: 24; sha256: 0a34f08d608cc8f8
 - field-count histogram: 8: 24
 
 
@@ -284,7 +289,7 @@ per-legislator roll-call votes
 
 committee codes and names
 
-- bytes: 2,496; rows: 56; sha256: 898c3486fbded01c
+- bytes: 2,552; rows: 56; sha256: 8ae7100c50d49548
 - field-count histogram: 3: 56
 
 
@@ -315,7 +320,7 @@ Session years: {'2027': 132}
 
 ## Parse: LsrsOnly.txt
 
-{"lines": 3147, "records": 3105, "expected_fields": 8, "joined": 37, "irregular": 0}
+{"lines": 3362, "records": 3320, "expected_fields": 8, "joined": 37, "irregular": 0}
 
 
 ## Parse: Docket.txt
@@ -370,7 +375,7 @@ Session years: {'2027': 136}
 
 ## Parse: LsrSponsors.txt
 
-{"lines": 2362, "records": 2362, "expected_fields": 5, "joined": 0, "irregular": 0}
+{"lines": 2601, "records": 2601, "expected_fields": 5, "joined": 0, "irregular": 0}
 
 
 ## Parse: RollCallSummary.txt
