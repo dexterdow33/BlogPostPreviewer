@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T07:55:07+00:00",
-  "fetched_at": "2026-12-19T07:55:07+00:00",
-  "as_of": "2026-12-19",
+  "generated_at": "2026-12-20T08:10:48+00:00",
+  "fetched_at": "2026-12-20T08:10:48+00:00",
+  "as_of": "2026-12-20",
   "sessions": [
     {
       "session": "2025",
       "file": "nh_bills_2025.json",
       "bills": 847,
-      "with_title": 700,
+      "with_title": 847,
       "by_group": {
         "killed": 501,
         "law": 305,

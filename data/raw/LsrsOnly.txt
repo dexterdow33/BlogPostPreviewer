@@ -978,6 +978,7 @@ Providing that the New Hampshire presidential primary shall be the first preside
 27-0369|10748|380|2027|Sponsor||H|retaining procedures for withdrawal from a cooperative school district to require a vote for withdrawal by members of all districts, and modifying the procedures for discontinuance of schools.
 27-0369|11235|380|2027|Sponsor||H|retaining procedures for withdrawal from a cooperative school district to require a vote for withdrawal by members of all districts, and modifying the procedures for discontinuance of schools.
 27-0370|10678|381|2027|Prime||H|relative to the offense of domestic violence and adding an offense of pattern of domestic violence.
+27-0370|10980|381|2027|Sponsor||H|relative to the offense of domestic violence and adding an offense of pattern of domestic violence.
 27-0371|9942|382|2027|Prime||H|relative to requirements for electors in electoral college.
 27-0372|9942|383|2027|Prime||H|establishing an online method for submission of voter registration applications limited to individuals with a Real ID.
 27-0374|10604|385|2027|Prime||S|relative to the availability of funds in the New Hampshire oil discharge and disposal cleanup fund.
@@ -1140,6 +1141,7 @@ Providing that the New Hampshire presidential primary shall be the first preside
 27-0445|10748|456|2027|Sponsor||H|relative to the minimum qualifications for the commissioner and deputy commissioner of the department of education.
 27-0445|10885|456|2027|Sponsor||H|relative to the minimum qualifications for the commissioner and deputy commissioner of the department of education.
 27-0445|10896|456|2027|Prime||H|relative to the minimum qualifications for the commissioner and deputy commissioner of the department of education.
+27-0446|9890|457|2027|Sponsor||H|establishing annual reporting requirements for the secretary of state related to random citizenship audits of registered voters.
 27-0446|11232|457|2027|Prime||H|establishing annual reporting requirements for the secretary of state related to random citizenship audits of registered voters.
 27-0447|4998|458|2027|Prime||H|relative to using student identification cards as a means of identification in order to vote. 
 27-0448|579|459|2027|Sponsor||H|relative to background checks for firearms transfers.
@@ -1201,6 +1203,7 @@ Providing that there shall be no age limitation for a person to hold the office 
 Providing that there shall be no age limitation for a person to hold the office of county sheriff
 27-0465|11696|476|2027|Prime||H|relative to the education freedom account program.
 27-0465|11697|476|2027|Sponsor||H|relative to the education freedom account program.
+27-0465|11874|476|2027|Sponsor||H|relative to the education freedom account program.
 27-0466|905|477|2027|Prime||H|permitting Rockingham county to adopt a biennial budget. 
 27-0466|9224|477|2027|Sponsor||H|permitting Rockingham county to adopt a biennial budget. 
 27-0466|10604|477|2027|Sponsor||S|permitting Rockingham county to adopt a biennial budget. 
@@ -1540,6 +1543,7 @@ Providing that there shall be no age limitation for a person to hold the office 
 27-0578|10785|590|2027|Sponsor||H|establishing a committee to study the management and operation of public water systems.
 27-0578|10856|590|2027|Prime||H|establishing a committee to study the management and operation of public water systems.
 27-0579|8986|591|2027|Prime||H|relative to the overtaking and passing of a school bus on all public and private ways.
+27-0579|10910|591|2027|Sponsor||H|relative to the overtaking and passing of a school bus on all public and private ways.
 27-0580|880|592|2027|Sponsor||H|modifying the powers of the state board of education.
 27-0580|9754|592|2027|Sponsor||H|modifying the powers of the state board of education.
 27-0580|9889|592|2027|Sponsor||H|modifying the powers of the state board of education.
@@ -1991,6 +1995,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0740|9156|752|2027|Sponsor||H|requiring the disclosure of the source of certain political donations in state elections. 
 27-0740|9890|752|2027|Sponsor||H|requiring the disclosure of the source of certain political donations in state elections. 
 27-0740|11232|752|2027|Sponsor||H|requiring the disclosure of the source of certain political donations in state elections. 
+27-0740|11704|752|2027|Sponsor||H|requiring the disclosure of the source of certain political donations in state elections. 
 27-0740|11728|752|2027|Sponsor||H|requiring the disclosure of the source of certain political donations in state elections. 
 27-0740|11752|752|2027|Prime||H|requiring the disclosure of the source of certain political donations in state elections. 
 27-0740|11753|752|2027|Sponsor||H|requiring the disclosure of the source of certain political donations in state elections. 
@@ -2002,6 +2007,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0741|10885|753|2027|Sponsor||H|relative to state participation in the Medicaid direct certification program for free and reduced price school meals and making an appropriation therefor. 
 27-0741|10910|753|2027|Prime||H|relative to state participation in the Medicaid direct certification program for free and reduced price school meals and making an appropriation therefor. 
 27-0741|11235|753|2027|Sponsor||H|relative to state participation in the Medicaid direct certification program for free and reduced price school meals and making an appropriation therefor. 
+27-0741|11733|753|2027|Sponsor||H|relative to state participation in the Medicaid direct certification program for free and reduced price school meals and making an appropriation therefor. 
 27-0741|11896|753|2027|Sponsor||S|relative to state participation in the Medicaid direct certification program for free and reduced price school meals and making an appropriation therefor. 
 27-0741|11900|753|2027|Sponsor||S|relative to state participation in the Medicaid direct certification program for free and reduced price school meals and making an appropriation therefor. 
 27-0741|11901|753|2027|Sponsor||S|relative to state participation in the Medicaid direct certification program for free and reduced price school meals and making an appropriation therefor. 
@@ -2019,6 +2025,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0747|9999|759|2027|Prime||H|establishing a local river management advisory committee grant program and making an appropriation therefor. 
 27-0747|11287|759|2027|Sponsor||H|establishing a local river management advisory committee grant program and making an appropriation therefor. 
 27-0747|11897|759|2027|Sponsor||S|establishing a local river management advisory committee grant program and making an appropriation therefor. 
+27-0751|9754|763|2027|Sponsor||H|relative to testing for education freedom account students.
 27-0751|10600|763|2027|Sponsor||S|relative to testing for education freedom account students.
 27-0751|10779|763|2027|Sponsor||H|relative to testing for education freedom account students.
 27-0751|10885|763|2027|Prime||H|relative to testing for education freedom account students.
@@ -2052,6 +2059,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0764|11698|776|2027|Sponsor||H|relative to the annual verification of registered voter checklists.
 27-0765|9059|777|2027|Prime||H|increasing the minimum age for all forms of gambling except boxing. 
 27-0766|43|779|2027|Sponsor||S|relative to the eviction process and notification requirements.
+27-0766|10741|779|2027|Sponsor||H|relative to the eviction process and notification requirements.
 27-0766|10750|779|2027|Prime||H|relative to the eviction process and notification requirements.
 27-0766|10903|779|2027|Sponsor||H|relative to the eviction process and notification requirements.
 27-0766|11167|779|2027|Sponsor||H|relative to the eviction process and notification requirements.
@@ -2122,6 +2130,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0786|11463|800|2027|Prime||S|relative to certification of recovery residences.
 27-0786|11901|800|2027|Sponsor||S|relative to certification of recovery residences.
 27-0787|43|801|2027|Sponsor||S|restoring the domicile affidavit for voter registration. 
+27-0787|9890|801|2027|Sponsor||H|restoring the domicile affidavit for voter registration. 
 27-0787|11753|801|2027|Prime||H|restoring the domicile affidavit for voter registration. 
 27-0788|11286|802|2027|Prime||H|relative to the use of artificial intelligence in certain property listings.
 27-0789|11753|803|2027|Prime||H|relative to the deadline to remove voters from the checklist.
@@ -2146,6 +2155,8 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0792|11902|806|2027|Sponsor||S|requiring municipalities to allow multi-family dwelling units in mixed-use development zoning districts.
 27-0793|43|807|2027|Sponsor||S|relative to licensing requirements for the natural organic reduction of human remains.
 27-0793|678|807|2027|Sponsor||H|relative to licensing requirements for the natural organic reduction of human remains.
+27-0793|9909|807|2027|Sponsor||H|relative to licensing requirements for the natural organic reduction of human remains.
+27-0793|10820|807|2027|Sponsor||H|relative to licensing requirements for the natural organic reduction of human remains.
 27-0793|10900|807|2027|Prime||H|relative to licensing requirements for the natural organic reduction of human remains.
 27-0793|11722|807|2027|Sponsor||H|relative to licensing requirements for the natural organic reduction of human remains.
 27-0794|11752|808|2027|Prime||H|enabling municipalities to adopt a homestead property tax exemption. 
@@ -2159,7 +2170,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0800|10857|814|2027|Prime||H|relative to petitions for certain orders of protection where the subject of the order is either released on bail or on probation.
 27-0800|10896|814|2027|Sponsor||H|relative to petitions for certain orders of protection where the subject of the order is either released on bail or on probation.
 27-0801|11235|815|2027|Prime||H|relative to excused absences for civic and career technical education and civic activities.
-27-0803|9874|817|2027|Prime||H|prohibiting and creating penalities for the use or distribution of single-use plastic bags at retail establishments. 
+27-0803|9874|817|2027|Prime||H|prohibiting and creating penalties for the use or distribution of single-use plastic bags at retail establishments. 
 27-0804|35|818|2027|Sponsor||S|relative to annual employee submission for review against the state registry for abuse, neglect, or exploitation.
 27-0804|926|818|2027|Sponsor||S|relative to annual employee submission for review against the state registry for abuse, neglect, or exploitation.
 27-0804|8749|818|2027|Sponsor||H|relative to annual employee submission for review against the state registry for abuse, neglect, or exploitation.
@@ -2212,6 +2223,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0815|8479|830|2027|Sponsor||H|relative to balloons being released into the air. 
 27-0815|10749|830|2027|Sponsor||H|relative to balloons being released into the air. 
 27-0815|11167|830|2027|Prime||H|relative to balloons being released into the air. 
+27-0815|11172|830|2027|Sponsor||H|relative to balloons being released into the air. 
 27-0815|11235|830|2027|Sponsor||H|relative to balloons being released into the air. 
 27-0815|11655|830|2027|Sponsor||H|relative to balloons being released into the air. 
 27-0816|8531|831|2027|Sponsor||H|relative to evictions for good cause. 
@@ -2224,6 +2236,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0819|9874|834|2027|Prime||H|relative to the restoration of emission standard testing in New Hampshire.
 27-0820|8612|835|2027|Sponsor||H|relative to protections for tenants facing domestic violence. 
 27-0820|10600|835|2027|Sponsor||S|relative to protections for tenants facing domestic violence. 
+27-0820|10741|835|2027|Sponsor||H|relative to protections for tenants facing domestic violence. 
 27-0820|10750|835|2027|Sponsor||H|relative to protections for tenants facing domestic violence. 
 27-0820|10857|835|2027|Prime||H|relative to protections for tenants facing domestic violence. 
 27-0820|10896|835|2027|Sponsor||H|relative to protections for tenants facing domestic violence. 
@@ -2270,7 +2283,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0856|779|870|2027|Prime||H|relative to the sale of Keno through the lottery commission's Internet and mobile application sales. 
 27-0858|11234|872|2027|Prime||H|relative to the acceptance of expired government-issued identification by state and local government agencies.
 27-0860|11716|874|2027|Prime||H|enabling persons 16-years of age to pre-register to vote.
-27-0861|11234|875|2027|Prime||H|relative to providing free nondriver identification cards to low income New Hampshire residents.
+27-0861|11234|875|2027|Prime||H|relative to providing free nondriver picture identification and REAL ID cards to low income New Hampshire residents.
 27-0862|8531|876|2027|Prime||H|relative to interpreter training programs at public institutions of higher education.
 27-0863|11716|877|2027|Prime||H|making days of election state holidays.
 27-0864|11716|878|2027|Prime||H|requiring the use of seat belts during the operation of motor vehicles. 
@@ -2441,12 +2454,14 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0945|11901|959|2027|Sponsor||S|prohibiting the intentional addition of per- and polyfluoroalkyl substances in firefighting personal protective equipment.
 27-0946|10832|960|2027|Prime||H|restricting certain uses of artifical intelligence as it relates to the collection of a consumer's personal data. 
 27-0946|11194|960|2027|Sponsor||H|restricting certain uses of artifical intelligence as it relates to the collection of a consumer's personal data. 
+27-0946|11684|960|2027|Sponsor||H|restricting certain uses of artifical intelligence as it relates to the collection of a consumer's personal data. 
 27-0946|11728|960|2027|Sponsor||H|restricting certain uses of artifical intelligence as it relates to the collection of a consumer's personal data. 
 27-0946|11762|960|2027|Sponsor||H|restricting certain uses of artifical intelligence as it relates to the collection of a consumer's personal data. 
 27-0948|11767|962|2027|Prime||H|establishing a statewide active demand-response energy tariff. 
 27-0949|679|963|2027|Sponsor||H|requiring the disclosure of the use of artificial intelligence in the conduct of any trade or commerce.
 27-0949|10832|963|2027|Prime||H|requiring the disclosure of the use of artificial intelligence in the conduct of any trade or commerce.
 27-0949|11194|963|2027|Sponsor||H|requiring the disclosure of the use of artificial intelligence in the conduct of any trade or commerce.
+27-0949|11673|963|2027|Sponsor||H|requiring the disclosure of the use of artificial intelligence in the conduct of any trade or commerce.
 27-0949|11684|963|2027|Sponsor||H|requiring the disclosure of the use of artificial intelligence in the conduct of any trade or commerce.
 27-0949|11728|963|2027|Sponsor||H|requiring the disclosure of the use of artificial intelligence in the conduct of any trade or commerce.
 27-0949|11762|963|2027|Sponsor||H|requiring the disclosure of the use of artificial intelligence in the conduct of any trade or commerce.
@@ -2539,6 +2554,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-1025|10714|1039|2027|Sponsor||H|relative to organized retail crime.
 27-1025|11360|1039|2027|Sponsor||H|relative to organized retail crime.
 27-1025|11424|1039|2027|Prime||H|relative to organized retail crime.
+27-1025|11891|1039|2027|Sponsor||H|relative to organized retail crime.
 27-1026|7705|1040|2027|Prime||H|adding reasonable proof of domicile or property ownership requirements relative to the exercise of right-to-know requests.
 27-1028|10980|1042|2027|Prime||H|relative to visitation by great-grandparents.
 27-1029|684|1043|2027|Prime||H|establishing a mattress recycling program.  
@@ -2791,6 +2807,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-1154|684|1169|2027|Sponsor||H|enabling veterinary technicians to give rabies vaccinations.
 27-1154|926|1169|2027|Sponsor||S|enabling veterinary technicians to give rabies vaccinations.
 27-1154|8858|1169|2027|Prime||H|enabling veterinary technicians to give rabies vaccinations.
+27-1154|9861|1169|2027|Sponsor||H|enabling veterinary technicians to give rabies vaccinations.
 27-1155|10785|1170|2027|Prime||H|relative to boat fee decals and the distribution of boat fee decal revenues. 
 27-1156|460|1171|2027|Sponsor||H|relative to licensing requirements for health care facilities established within a 15-mile radius of a critical access hospital.
 27-1156|8516|1171|2027|Sponsor||H|relative to licensing requirements for health care facilities established within a 15-mile radius of a critical access hospital.
@@ -3104,6 +3121,7 @@ Providing that certain exceptions may be made by the legislature for child witne
 27-1359|11902|1379|2027|Sponsor||S|establishing a special number plate for the surviving spouses of veterans.
 27-1360|7144|1380|2027|Prime||H|requiring public institutions of education, school administrative units, and public schools to disclose funding received from certain foreign sources.
 27-1361|9224|1381|2027|Sponsor||H|relative to the local option for keno. 
+27-1361|10896|1381|2027|Sponsor||H|relative to the local option for keno. 
 27-1361|10903|1381|2027|Sponsor||H|relative to the local option for keno. 
 27-1361|11230|1381|2027|Prime||H|relative to the local option for keno. 
 27-1362|11687|1382|2027|Prime||H|relative to immigration hearings by the general court. 
@@ -3257,7 +3275,7 @@ Providing that certain exceptions may be made by the legislature for child witne
 27-1500|10814|1522|2027|Prime||H|providing a cost of living adjustment for certain state retirees.
 27-1502|11524|1524|2027|Prime||H|relative to a basic needs living wage and the minimum wage. 
 27-1504|10820|1526|2027|Prime||H|relative to liability for revocation of conditional discharge.
-27-1505|9097|1527|2027|Prime||H|relative to reporting requirements for property owner and lienholder name changes.
+27-1505|9097|1527|2027|Prime||H|relative to recording liens and name changes of property owners and lienholders.
 27-1506|8613|1528|2027|Prime||H|specifying that where a driver's license was not renewed due to unpaid towing or storage fees such licensee is immediately eligible for license renewal, and requiring reasonable notice of possible license suspension as a condition for certain courts suspending a driver's license.
 27-1508|10820|1530|2027|Prime||H|relative to rights for employees hired by households and establishing a commission to study alternative approaches to domestic employment. 
 27-1509|11687|1531|2027|Prime||H|prohibiting residential housing providers from discriminating against applicants based on lawful income sources. 
