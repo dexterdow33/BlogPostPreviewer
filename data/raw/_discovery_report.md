@@ -1,6 +1,6 @@
 # NH dynamicdatadump discovery report
 
-Generated 2026-12-20T08:10:48+00:00
+Generated 2026-12-21T08:54:47+00:00
 
 ## Directory index
 
@@ -9,7 +9,7 @@ Generated 2026-12-20T08:10:48+00:00
 - /misc/General%20Court%20Harassment%20Policy%20and%20Addendum-1%202020.pdf
 - /misc/State House Complex Public Conduct Policy 2023.pdf
 
-_Files last pulled from the General Court: 2026-12-20T08:10:48+00:00._
+_Files last pulled from the General Court: 2026-12-21T08:54:47+00:00._
 
 ## LSRs.txt
 
@@ -107,7 +107,7 @@ one row per legislative service request / bill in the current session
 
 sponsor rows with bill-page document id and title
 
-- bytes: 448,982; rows: 3,380; sha256: 72a621294ceff193
+- bytes: 449,167; rows: 3,380; sha256: 5deb3f2966b64def
 - field-count histogram: 8: 3338, 1: 42
 
 
@@ -124,12 +124,12 @@ sponsor rows with bill-page document id and title
 
 ```
 [0]=27-0002
-[1]=9090
+[1]=10600
 [2]=2
 [3]=2027
 [4]=Sponsor
 [5]=
-[6]=H
+[6]=S
 [7]=establishing a temporary moratorium on data centers. 
 ```
 
