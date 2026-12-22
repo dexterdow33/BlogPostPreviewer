@@ -134,3 +134,59 @@
 2027|0093|12/17/2026 10:10:54 AM|HR8|H| To Be  Introduced 01/06/2027 and referred to Education Policy and Administration|12/17/2026 10:10:54 AM
 2027|0163|12/17/2026 10:18:54 AM|CACR3|H| To Be  Introduced 01/06/2027 and referred to Executive Departments and Administration|12/17/2026 10:18:54 AM
 2027|0104|12/17/2026 11:02:43 AM|HR7|H| To Be  Introduced 01/06/2027 and referred to State-Federal Relations and Veterans Affairs|12/17/2026 11:02:43 AM
+2027|0261|12/21/2026 11:00:05 AM|SB62|S| To Be  Introduced 01/06/2027 and Referred to Education;  SJ 2|12/21/2026 11:00:05 AM
+2027|0519|12/21/2026 11:00:27 AM|SB69|S| To Be  Introduced 01/06/2027 and Referred to Education;  SJ 2|12/21/2026 11:00:27 AM
+2027|0590|12/21/2026 11:00:46 AM|SB75|S| To Be  Introduced 01/06/2027 and Referred to Education;  SJ 2|12/21/2026 11:00:46 AM
+2027|0647|12/21/2026 11:01:01 AM|SB81|S| To Be  Introduced 01/06/2027 and Referred to Education;  SJ 2|12/21/2026 11:01:01 AM
+2027|0265|12/21/2026 11:01:33 AM|SB63|S| To Be  Introduced 01/06/2027 and Referred to Commerce;  SJ 2|12/21/2026 11:01:33 AM
+2027|0354|12/21/2026 11:01:45 AM|SB65|S| To Be  Introduced 01/06/2027 and Referred to Commerce;  SJ 2|12/21/2026 11:01:45 AM
+2027|0642|12/21/2026 11:02:04 AM|SB79|S| To Be  Introduced 01/06/2027 and Referred to Commerce;  SJ 2|12/21/2026 11:02:04 AM
+2027|0812|12/21/2026 11:02:20 AM|SB90|S| To Be  Introduced 01/06/2027 and Referred to Commerce;  SJ 2|12/21/2026 11:02:20 AM
+2027|0325|12/21/2026 11:06:41 AM|SB64|S| To Be  Introduced 01/06/2027 and Referred to Ways and Means;  SJ 2|12/21/2026 11:06:41 AM
+2027|0551|12/21/2026 11:07:19 AM|SB72|S| To Be  Introduced 01/06/2027 and Referred to Ways and Means;  SJ 2|12/21/2026 11:07:19 AM
+2027|0699|12/21/2026 11:08:07 AM|SB85|S| To Be  Introduced 01/06/2027 and Referred to Ways and Means;  SJ 2|12/21/2026 11:08:07 AM
+2027|0533|12/21/2026 11:08:51 AM|SB70|S| To Be  Introduced 01/06/2027 and Referred to Election Law and Municipal Affairs;  SJ 2|12/21/2026 11:08:51 AM
+2027|0535|12/21/2026 11:09:06 AM|SB71|S| To Be  Introduced 01/06/2027 and Referred to Election Law and Municipal Affairs;  SJ 2|12/21/2026 11:09:06 AM
+2027|0637|12/21/2026 11:09:27 AM|SB78|S| To Be  Introduced 01/06/2027 and Referred to Election Law and Municipal Affairs;  SJ 2|12/21/2026 11:09:27 AM
+2027|0476|12/21/2026 11:11:15 AM|SB66|S| To Be  Introduced 01/06/2027 and Referred to Executive Departments and Administration;  SJ 2|12/21/2026 11:11:15 AM
+2027|0496|12/21/2026 11:11:35 AM|SB68|S| To Be  Introduced 01/06/2027 and Referred to Executive Departments and Administration;  SJ 2|12/21/2026 11:11:35 AM
+2027|0587|12/21/2026 11:11:57 AM|SB74|S| To Be  Introduced 01/06/2027 and Referred to Executive Departments and Administration;  SJ 2|12/21/2026 11:11:57 AM
+2027|0596|12/21/2026 11:12:14 AM|SB76|S| To Be  Introduced 01/06/2027 and Referred to Executive Departments and Administration;  SJ 2|12/21/2026 11:12:14 AM
+2027|0752|12/21/2026 11:12:40 AM|SB87|S| To Be  Introduced 01/06/2027 and Referred to Executive Departments and Administration;  SJ 2|12/21/2026 11:12:40 AM
+2027|0489|12/21/2026 11:13:24 AM|SB67|S| To Be  Introduced 01/06/2027 and Referred to Finance;  SJ 2|12/21/2026 11:13:24 AM
+2027|0586|12/21/2026 11:14:07 AM|SB73|S| To Be  Introduced 01/06/2027 and Referred to Transportation;  SJ 2|12/21/2026 11:14:07 AM
+2027|0627|12/21/2026 11:15:00 AM|SB77|S| To Be  Introduced 01/06/2027 and Referred to Judiciary;  SJ 2|12/21/2026 11:15:00 AM
+2027|0644|12/21/2026 11:15:15 AM|SB80|S| To Be  Introduced 01/06/2027 and Referred to Judiciary;  SJ 2|12/21/2026 11:15:15 AM
+2027|0650|12/21/2026 11:16:18 AM|SB82|S| To Be  Introduced 01/06/2027 and Referred to Energy and Natural Resources;  SJ 2|12/21/2026 11:16:18 AM
+2027|0729|12/21/2026 11:16:45 AM|SB86|S| To Be  Introduced 01/06/2027 and Referred to Energy and Natural Resources;  SJ 2|12/21/2026 11:16:45 AM
+2027|0817|12/21/2026 11:17:04 AM|SB91|S| To Be  Introduced 01/06/2027 and Referred to Energy and Natural Resources;  SJ 2|12/21/2026 11:17:04 AM
+2027|0656|12/21/2026 11:17:45 AM|SB83|S| To Be  Introduced 01/06/2027 and Referred to Health and Human Services;  SJ 2|12/21/2026 11:17:45 AM
+2027|0665|12/21/2026 11:18:06 AM|SB84|S| To Be  Introduced 01/06/2027 and Referred to Health and Human Services;  SJ 2|12/21/2026 11:18:06 AM
+2027|0783|12/21/2026 11:18:21 AM|SB88|S| To Be  Introduced 01/06/2027 and Referred to Health and Human Services;  SJ 2|12/21/2026 11:18:21 AM
+2027|0792|12/21/2026 11:18:48 AM|SB89|S| To Be  Introduced 01/06/2027 and Referred to Housing and Childcare;  SJ 2|12/21/2026 11:18:48 AM
+2027|0359|12/21/2026 12:08:29 PM|HB122|H| To Be  Introduced 01/06/2027 and referred to Labor, Industrial and Rehabilitative Services|12/21/2026 12:08:29 PM
+2027|0407|12/21/2026 12:08:59 PM|HB123|H| To Be  Introduced 01/06/2027 and referred to Health, Human Services and Elderly Affairs|12/21/2026 12:08:59 PM
+2027|0409|12/21/2026 12:09:19 PM|HB124|H| To Be  Introduced 01/06/2027 and referred to Environment and Agriculture|12/21/2026 12:09:19 PM
+2027|0419|12/21/2026 12:09:37 PM|HB125|H| To Be  Introduced 01/06/2027 and referred to Criminal Justice and Public Safety|12/21/2026 12:09:37 PM
+2027|0436|12/21/2026 12:09:52 PM|HB126|H| To Be  Introduced 01/06/2027 and referred to Judiciary|12/21/2026 12:09:52 PM
+2027|0461|12/21/2026 12:10:26 PM|HB127|H| To Be  Introduced 01/06/2027 and referred to Health, Human Services and Elderly Affairs|12/21/2026 12:10:26 PM
+2027|0479|12/21/2026 12:10:49 PM|HB128|H| To Be  Introduced 01/06/2027 and referred to Criminal Justice and Public Safety|12/21/2026 12:10:49 PM
+2027|0541|12/21/2026 12:11:12 PM|HB129|H| To Be  Introduced 01/06/2027 and referred to Commerce and Consumer Affairs|12/21/2026 12:11:12 PM
+2027|0570|12/21/2026 12:11:38 PM|HB130|H| To Be  Introduced 01/06/2027 and referred to Criminal Justice and Public Safety|12/21/2026 12:11:38 PM
+2027|0604|12/21/2026 12:11:57 PM|HB131|H| To Be  Introduced 01/06/2027 and referred to Labor, Industrial and Rehabilitative Services|12/21/2026 12:11:57 PM
+2027|0659|12/21/2026 12:12:22 PM|HB132|H| To Be  Introduced 01/06/2027 and referred to Finance|12/21/2026 12:12:22 PM
+2027|1197|12/21/2026 12:12:50 PM|HB133|H| To Be  Introduced 01/06/2027 and referred to Executive Departments and Administration|12/21/2026 12:12:50 PM
+2027|1329|12/21/2026 12:13:07 PM|HB134|H| To Be  Introduced 01/06/2027 and referred to Executive Departments and Administration|12/21/2026 12:13:07 PM
+2027|0087|12/21/2026 12:13:24 PM|HB135|H| To Be  Introduced 01/06/2027 and referred to Commerce and Consumer Affairs|12/21/2026 12:13:24 PM
+2027|0091|12/21/2026 12:13:43 PM|HB136|H| To Be  Introduced 01/06/2027 and referred to Municipal and County Government|12/21/2026 12:13:43 PM
+2027|0102|12/21/2026 12:14:06 PM|HB137|H| To Be  Introduced 01/06/2027 and referred to Education Funding|12/21/2026 12:14:06 PM
+2027|0121|12/21/2026 12:14:30 PM|HB138|H| To Be  Introduced 01/06/2027 and referred to State-Federal Relations and Veterans Affairs|12/21/2026 12:14:30 PM
+2027|0170|12/21/2026 12:14:46 PM|HB139|H| To Be  Introduced 01/06/2027 and referred to Ways and Means|12/21/2026 12:14:46 PM
+2027|0172|12/21/2026 12:15:05 PM|HB140|H| To Be  Introduced 01/06/2027 and referred to Judiciary|12/21/2026 12:15:05 PM
+2027|0227|12/21/2026 12:15:29 PM|HB141|H| To Be  Introduced 01/06/2027 and referred to Commerce and Consumer Affairs|12/21/2026 12:15:29 PM
+2027|0413|12/21/2026 12:15:44 PM|HB142|H| To Be  Introduced 01/06/2027 and referred to Judiciary|12/21/2026 12:15:44 PM
+2027|0418|12/21/2026 12:16:01 PM|HB143|H| To Be  Introduced 01/06/2027 and referred to State-Federal Relations and Veterans Affairs|12/21/2026 12:16:01 PM
+2027|0471|12/21/2026 12:16:20 PM|HB144|H| To Be  Introduced 01/06/2027 and referred to Commerce and Consumer Affairs|12/21/2026 12:16:20 PM
+2027|0916|12/21/2026 12:16:39 PM|HB145|H| To Be  Introduced 01/06/2027 and referred to Commerce and Consumer Affairs|12/21/2026 12:16:39 PM
+2027|0344|12/21/2026 12:16:57 PM|HB146|H| To Be  Introduced 01/06/2027 and referred to Municipal and County Government|12/21/2026 12:16:57 PM
+2027|0169|12/21/2026 12:17:16 PM|HB147|H| To Be  Introduced 01/06/2027 and referred to Ways and Means|12/21/2026 12:17:16 PM

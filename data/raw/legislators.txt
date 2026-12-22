@@ -24,7 +24,7 @@
 8392|Edwards|Jess|C|H|2099|8|31|R|State House-House Member Mail|107 North Main Street|Concord|NH|03301|jess.edwards@gc.nh.gov
 926|Birdsell|Regina||S||8|19|R||||NH||Regina.Birdsell@gc.nh.gov
 35|Carson|Sharon|M.|S||8|14|R|107 North Main Street|State House, Room 120|Concord|NH|03301|Sharon.Carson@gc.nh.gov
-815|Avellani|Lino|M|H|2043|2|4|R||P.O. Box 516|Sanbornville|NH|03872-0516|lino.avellani@gc.nh.gov
+815|Avellani|Lino|M|H|4014|2|4|R||P.O. Box 516|Sanbornville|NH|03872-0516|lino.avellani@gc.nh.gov
 8739|Gray|James|P.|S||9|6|R|25 Capitol Street|State House Annex, Room 421I|Concord|NH|03301|James.Gray@gc.nh.gov
 8749|Pearson|Mark|A|H|1009|8|34|R|23 Faith Drive||Hampstead|NH|03841-2370|Mark.Pearson@gc.nh.gov
 43|Watters|David|H.|S||9|4|D|107 North State Street|State House, Room 106|Concord|NH|03301|David.Watters@gc.nh.gov
@@ -60,14 +60,17 @@
 9097|Dargie|Paul|P|H|3056|6|43|D|136 Prospect Street||Milford|NH|03055-3725|Paul.Dargie@gc.nh.gov
 10885|Balboni|Peggy||H|5032|8|38|D|PO Box 723||Rye Beach|NH|03871|Peggy.Balboni@gc.nh.gov
 11171|Gruber|James||H|4073|3|9|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|James.Gruber@gc.nh.gov
+11174|Ahlborn-Hsu|Tom|C|H|1032|3|13|D|103 Prescott Road Box 305||Jaffrey|NH|03452-6638|Tom.AhlbornHsu@gc.nh.gov
 11181|Lucas|Janet|Marie|H|3098|5|7|D|PO Box 1267||Campton|NH|03223-1267|Janet.Lucas@gc.nh.gov
 11183|Rockmore|Ellen|B|H|4071|5|12|D|2 Storrs Road||Hanover|NH|03755-2410|Ellen.Rockmore@gc.nh.gov
 11184|Spahr|Terry||H|4083|5|12|D|81 Wolfeboro Road||Hanover|NH|03755-3851|Terry.Spahr@gc.nh.gov
 11286|Wade|Alice|C|H|4017|9|21|D|State House-Member Mail|107 North Main Street|Concord|NH|03301|Alice.Wade@gc.nh.gov
 11291|Miller|Seth|B|H|3108|9|21|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Seth.Miller@gc.nh.gov
+11740|Audet|Rebecca|T|H|2070|8|22|D|PO Box 43||New Castle|NH|03854-0043|Rebecca.Audet@gc.nh.gov
 10813|Wheeler|Jonah|Orion|H|5038|6|33|D|PO Box 33||Peterborough|NH|03458-0033|Jonah.Wheeler@gc.nh.gov
 10407|Rombeau|Catherine|A|H|4010|6|2|D|PO Box 10012||Bedford|NH|03110-0012|Catherine.Rombeau@gc.nh.gov
 10762|Baldwin|Heather|P|H|4094|5|4|D|363 Thornton Gore Road||Thornton|NH|03285-6807|Heather.Baldwin@gc.nh.gov
+11685|Anthony|Frank||H|2094|6|24|D|435 Amherst Street Apt.2||Manchester|NH|03104-4571|Frank.Anthony@gc.nh.gov
 11424|DeRoy|Susan|G|H|1030|9|3|R|PO Box 195||New Durham|NH|03855-0195|Susan.DeRoy@gc.nh.gov
 11267|Scherr|Buzz||H|4089|8|26|D|390 Greenleaf Avenue||Portsmouth|NH|03801-5370|buzzfornh@gmail.com
 11268|Sorensen|Carrie||H|4070|8|28|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Carrie.Sorensen@gc.nh.gov
@@ -78,7 +81,7 @@
 943|Hill|Gregory|G.|H|1043|7|2|R|1 Knowles Farm Road||Northfield|NH|03276-4517|greghillnh@gmail.com
 901|Osborne|Jason|M.|H|2001|8|2|R|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Jason@Osborne4NH.com
 880|Luneau|David|J.|H|5018|7|9|D|211 Putney Hill Road||Hopkinton|NH|03229-2510|dluneauNH@gmail.com
-5122|Harrington|Michael|D|H|2008|9|18|R|82 Garland Road||Strafford|NH|03884-6835|harringt@metrocast.net
+5122|Harrington|Michael|D|H|2008|9|18|R|82 Garland Road||Strafford|NH|03884-6835|harringt1@metrocast.net
 8422|Janvrin|Jason|A.|H|1038|8|30|r|68 Dows Lane||Seabrook|NH|03874-4201|Jason.Janvrin@gc.nh.gov
 8615|Gilman|Julie|D|H|3051|8|11|D|96 High Street||Exeter|NH|03833-2919|Julie.Gilman@gc.nh.gov
 8324|Freeman|Lisa|M|H|3043|1|8|R|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Lisa.Freeman@gc.nh.gov
@@ -165,6 +168,7 @@
 10288|Ming|Ben||H|3031|6|35|d|PO Box 962||Hollis|NH|03049|Ben.Ming@gc.nh.gov
 10574|Nagel|David|J|H|3109|1|6|D|PO Box 120||Gilmanton|NH|03237-0120|davidnagelmd@gmail.com
 10750|Newell|Jodi|K|H|4067|3|4|D|32 Leverette Street||Keene|NH|03431-2417|Jodi.Newell@gc.nh.gov
+11698|Aho|Ethan||H|4064|6|43|D|87 West Street||Milford|NH|03055-4855|Ethan.Aho@gc.nh.gov
 736|Khan|Aboul|B|H|3014|8|30|R|7 Halls Way||Seabrook|NH|03874-4590|Aboul.Khan@gc.nh.gov
 450|Leishman|Peter|R|H|5037|6|33|D|39 Birch Road| |Peterborough|NH|03458-1900|prleishman@aol.com
 635|Lundgren|David|C|H|3065|8|16|R|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Qtipnh@aol.com
@@ -212,7 +216,9 @@
 11399|Miner|Laurence|A|H|3048|8|7|R|63 South Road||Fremont|NH|03044-3406|Laurence.Miner@gc.nh.gov
 11401|DeVito|Sayra|Lynn|H|3019|8|8|R|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Sayra.DeVito@gc.nh.gov
 11413|Markell|Jay|D|H|3070|8|18|R|PO Box 256||Atkinson|NH|03811-0256|Jay.Markell@gc.nh.gov
+7782|Allen|W. Gordon||H|1014|6|30|D|21 Summer Street| |Antrim|NH|03440-3608|Gordon.Allen@gc.nh.gov
 11524|Butler|Billie||H|4019|9|12|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|
+11803|Abuhav|Jake||H|4083|5|11|R|272 Turnpike Road||Grafton|NH|03240-3724|Jake.Abuhav@gc.nh.gov
 11896|Harned|Rebecca||S||7|7|D||||NH||Rebecca.Harned@gc.nh.gov
 11900|Telerski|Laura||S||6|13|D||||NH||laura.telerski@gc.nh.gov
 11901|McCarthy|Dian||S||6|16|D|107 North Main Street|State House, Room 124|Concord|NH|03301|Dian.McCarthy@gc.nh.gov
