@@ -1,6 +1,6 @@
 # NH dynamicdatadump discovery report
 
-Generated 2026-12-23T08:47:22+00:00
+Generated 2026-12-24T08:52:01+00:00
 
 ## Directory index
 
@@ -9,14 +9,14 @@ Generated 2026-12-23T08:47:22+00:00
 - /misc/General%20Court%20Harassment%20Policy%20and%20Addendum-1%202020.pdf
 - /misc/State House Complex Public Conduct Policy 2023.pdf
 
-_Files last pulled from the General Court: 2026-12-23T08:47:22+00:00._
+_Files last pulled from the General Court: 2026-12-24T08:52:01+00:00._
 
 ## LSRs.txt
 
 one row per legislative service request / bill in the current session
 
-- bytes: 42,175; rows: 188; sha256: ce9ffa0ad493d64c
-- field-count histogram: 39: 188
+- bytes: 8,189; rows: 36; sha256: dfb9dd6b397ae5d4
+- field-count histogram: 39: 35, 3: 1
 
 
 ```
@@ -107,8 +107,8 @@ one row per legislative service request / bill in the current session
 
 sponsor rows with bill-page document id and title
 
-- bytes: 487,679; rows: 3,684; sha256: f6205d6dd9c5bbe7
-- field-count histogram: 8: 3642, 1: 42
+- bytes: 501,491; rows: 3,785; sha256: f5f719570ee06d85
+- field-count histogram: 8: 3743, 1: 42
 
 
 ```
@@ -165,17 +165,9 @@ docket actions (one row per action)
 
 sponsors in sequence, with prime flag
 
-- bytes: 59,513; rows: 3,011; sha256: eaf5f0b1c9a58ee1
-- field-count histogram: 5: 3011
+- bytes: 63,067; rows: 3,189; sha256: 724547b26077a152
+- field-count histogram: 5: 3189
 
-
-```
-[0]=2027
-[1]=586
-[2]=6
-[3]=35
-[4]=0
-```
 
 ```
 [0]=2027
@@ -185,11 +177,19 @@ sponsors in sequence, with prime flag
 [4]=0
 ```
 
+```
+[0]=2027
+[1]=619
+[2]=6
+[3]=35
+[4]=0
+```
+
 ## legislators.txt
 
 legislator roster
 
-- bytes: 45,123; rows: 424; sha256: abb29e5bf0ca6c6d
+- bytes: 45,128; rows: 424; sha256: 85a403e39238a19b
 - field-count histogram: 15: 424
 
 
@@ -313,14 +313,14 @@ committee codes and names
 
 ## Parse: LSRs.txt
 
-{"lines": 188, "records": 188, "expected_fields": 39, "joined": 0, "irregular": 0}
+{"lines": 36, "records": 35, "expected_fields": 39, "joined": 0, "irregular": 1}
 
-Session years: {'2027': 188}
+Session years: {'2027': 35}
 
 
 ## Parse: LsrsOnly.txt
 
-{"lines": 3684, "records": 3642, "expected_fields": 8, "joined": 37, "irregular": 0}
+{"lines": 3785, "records": 3743, "expected_fields": 8, "joined": 37, "irregular": 0}
 
 
 ## Parse: Docket.txt
@@ -377,7 +377,7 @@ Session years: {'2027': 192}
 
 ## Parse: LsrSponsors.txt
 
-{"lines": 3011, "records": 3011, "expected_fields": 5, "joined": 0, "irregular": 0}
+{"lines": 3189, "records": 3189, "expected_fields": 5, "joined": 0, "irregular": 0}
 
 
 ## Parse: RollCallSummary.txt

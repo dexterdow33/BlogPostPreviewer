@@ -197,7 +197,7 @@
 8745|Gannon|Bill|M.|S||8|23|R||||NH||William.Gannon@gc.nh.gov
 10796|Mosley|Maxine||H|3066|6|16|D|76 Sherburne Street||Manchester|NH|03104-5629|Maxine.Mosley@gc.nh.gov
 11041|Fracht|David||H|3045|5|16|D|PO Box 1065||Enfield|NH|03748-1065|David.fracht@gc.nh.gov 
-11083|Turcotte|Alisson|A|H|2042|7|11|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Al.Turcotte@gc.nh.gov
+11083|Turcotte|Alisson|A|H|2042|7|11|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|alisson.turcotte@gc.nh.gov
 684|Burns|Scott|A.|H|3027|7|3|D|144 Woodridge Road||Franklin|NH|03235-1919|Scott.Burns@gc.nh.gov
 11166|Germana|Dylan|N|H|2066|3|1|D|206 Baker Street||Keene|NH|03431-4340|Dylan.Germana@gc.nh.gov
 11167|O'Rorke|Terri||H|3080|3|7|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|terri.ororke@gc.nh.gov
