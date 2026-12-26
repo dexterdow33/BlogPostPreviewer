@@ -923,8 +923,10 @@ Providing that the New Hampshire presidential primary shall be the first preside
 27-0350|11218|353|2027|Sponsor||H|relative to duplexes and multifamily conversions.
 27-0351|9942|354|2027|Prime||H|relative to civics education and voting.
 27-0351|10980|354|2027|Sponsor||H|relative to civics education and voting.
-27-0352|43|363|2027|Prime|SB115|S|relative to starter homes, downsizing homes, and home developments.
+27-0351|11673|354|2027|Sponsor||H|relative to civics education and voting.
+27-0351|11721|354|2027|Sponsor||H|relative to civics education and voting.
 27-0352|11898|363|2027|Sponsor|SB115|S|relative to starter homes, downsizing homes, and home developments.
+27-0352|43|363|2027|Prime|SB115|S|relative to starter homes, downsizing homes, and home developments.
 27-0352|9856|363|2027|Sponsor|SB115|S|relative to starter homes, downsizing homes, and home developments.
 27-0352|10799|363|2027|Sponsor|SB115|H|relative to starter homes, downsizing homes, and home developments.
 27-0352|11348|363|2027|Sponsor|SB115|H|relative to starter homes, downsizing homes, and home developments.
@@ -991,6 +993,7 @@ Providing that the New Hampshire presidential primary shall be the first preside
 27-0362|11291|373|2027|Prime|HB167|H|permitting bicyclists to treat stop signs as yield signs and stop lights as stop signs.
 27-0363|414|374|2027|Prime||H|relative to the establishment of political subdivision risk management programs regulated by the insurance department.
 27-0364|11286|375|2027|Prime||H|making certain technical corrections to the statutes and repealing outdated deadlines. 
+27-0365|9093|376|2027|Sponsor||H|relative to the amount charities can receive from charitable gaming and creating an endowment fund for interest accrued to be disbursed to participating charities annually. 
 27-0365|11184|376|2027|Prime||H|relative to the amount charities can receive from charitable gaming and creating an endowment fund for interest accrued to be disbursed to participating charities annually. 
 27-0366|9059|377|2027|Prime|HB59|H|relative to pre-election procedures for municipalities without selectmen.
 27-0366|9156|377|2027|Sponsor|HB59|H|relative to pre-election procedures for municipalities without selectmen.
@@ -1056,6 +1059,7 @@ Providing that the New Hampshire presidential primary shall be the first preside
 27-0393|11891|404|2027|Sponsor||H|relative to allowing manufactured housing development on certain individual lots and within manufactured housing parks zoned for residential use.
 27-0394|4437|405|2027|Prime||H|relative to the meaning of "priority guidelines" and relative to supplemental education fees.
 27-0395|4437|406|2027|Prime||H|relative to mandatory multi-district schools administrative units for certain school districts and establishing district bonuses tied to staffing efficiency.
+27-0395|11891|406|2027|Sponsor||H|relative to mandatory multi-district schools administrative units for certain school districts and establishing district bonuses tied to staffing efficiency.
 27-0396|4437|407|2027|Prime||H|relative to the cost of an opportunity for an adequate education for students receiving special education services.
 27-0398|4437|409|2027|Prime||H|relative to the taxation of solar energy systems.
 27-0399|4437|410|2027|Prime||H|relative to the duration of standard and net metering tariffs.
@@ -1145,16 +1149,20 @@ Providing that the New Hampshire presidential primary shall be the first preside
 27-0426|10896|437|2027|Sponsor|HB173|H|allowing schools to require facial coverings during epidemics and pandemics.
 27-0427|676|438|2027|Prime||H|relative to providing early representation for indigent persons whose liberty is at stake.
 27-0427|10766|438|2027|Sponsor||H|relative to providing early representation for indigent persons whose liberty is at stake.
-27-0427|9905|438|2027|Sponsor||H|relative to providing early representation for indigent persons whose liberty is at stake.
+27-0427|7903|438|2027|Sponsor||H|relative to providing early representation for indigent persons whose liberty is at stake.
 27-0427|11884|438|2027|Sponsor||H|relative to providing early representation for indigent persons whose liberty is at stake.
+27-0427|9905|438|2027|Sponsor||H|relative to providing early representation for indigent persons whose liberty is at stake.
 27-0427|11218|438|2027|Sponsor||H|relative to providing early representation for indigent persons whose liberty is at stake.
 27-0428|684|439|2027|Sponsor||H|establishing a cause of action against the state for violation of individual rights.
 27-0428|676|439|2027|Prime||H|establishing a cause of action against the state for violation of individual rights.
 27-0428|11884|439|2027|Sponsor||H|establishing a cause of action against the state for violation of individual rights.
+27-0428|7903|439|2027|Sponsor||H|establishing a cause of action against the state for violation of individual rights.
 27-0428|9905|439|2027|Sponsor||H|establishing a cause of action against the state for violation of individual rights.
 27-0428|11218|439|2027|Sponsor||H|establishing a cause of action against the state for violation of individual rights.
 27-0430|771|441|2027|Prime||H|relative to the assurance provided by school districts that pupils entitled to transportation are not subject to unsafe conditions while walking to and at the location of school bus stops. 
 27-0431|11413|442|2027|Prime||H|authorizing the state to issue bonds to fund public school expenses.
+27-0432|11396|443|2027|Sponsor||H|applying the laws of homicide, assault, and wrongful death equally to an offense against any victim regardless of whether the victim is an unborn child or was born alive, and repealing or modifying certain abortion laws.
+27-0432|9866|443|2027|Sponsor||H|applying the laws of homicide, assault, and wrongful death equally to an offense against any victim regardless of whether the victim is an unborn child or was born alive, and repealing or modifying certain abortion laws.
 27-0432|10578|443|2027|Prime||H|applying the laws of homicide, assault, and wrongful death equally to an offense against any victim regardless of whether the victim is an unborn child or was born alive, and repealing or modifying certain abortion laws.
 27-0434|579|445|2027|Prime||H|renaming Columbus Day as Indigenous People's Day.
 27-0434|8613|445|2027|Sponsor||H|renaming Columbus Day as Indigenous People's Day.
@@ -1421,6 +1429,7 @@ Providing that there shall be no age limitation for a person to hold the office 
 27-0500|926|512|2027|Sponsor|SB146|S|modifying the definition of "child" in foster care and residential placement.
 27-0500|11458|512|2027|Prime|SB146|S|modifying the definition of "child" in foster care and residential placement.
 27-0501|617|513|2027|Prime|HB178|H|adding a vice-chair to the organization of county commissioners.
+27-0502|8412|514|2027|Sponsor||H|increasing the number of county commissioners in Rockingham county and Hillsborough county.
 27-0502|617|514|2027|Prime||H|increasing the number of county commissioners in Rockingham county and Hillsborough county.
 27-0503|8745|515|2027|Sponsor|SB94|S|allowing compentency-validated LPNs to determine and pronounce deaths under certain circumstances.
 27-0503|11458|515|2027|Prime|SB94|S|allowing compentency-validated LPNs to determine and pronounce deaths under certain circumstances.
@@ -1493,6 +1502,7 @@ Providing that there shall be no age limitation for a person to hold the office 
 27-0524|8479|536|2027|Prime||H|providing for the payment of fish and game department employee retirement benefits from the general fund.
 27-0525|9044|537|2027|Prime||H|relative to a qualified privilege for disclosures of sexual assault or sexual abuse.
 27-0525|10910|537|2027|Sponsor||H|relative to a qualified privilege for disclosures of sexual assault or sexual abuse.
+27-0525|9999|537|2027|Sponsor||H|relative to a qualified privilege for disclosures of sexual assault or sexual abuse.
 27-0526|9090|538|2027|Prime||H|establishing a commission to study access to subsidized housing and make recommendations for its development. 
 27-0527|43|539|2027|Prime|SB60|S|relative to the continuation of wastewater services when public sewer systems and wastewater facilities are replaced, relocated, or cease to operate.
 27-0527|9404|539|2027|Sponsor|SB60|S|relative to the continuation of wastewater services when public sewer systems and wastewater facilities are replaced, relocated, or cease to operate.
@@ -1503,8 +1513,9 @@ Providing that there shall be no age limitation for a person to hold the office 
 27-0527|11898|539|2027|Sponsor|SB60|S|relative to the continuation of wastewater services when public sewer systems and wastewater facilities are replaced, relocated, or cease to operate.
 27-0528|11874|540|2027|Prime||H|relative to the right of first refusal for unused district facilities.
 27-0530|10750|542|2027|Prime||H|establishing a grant program for certain low to moderate income homeowners to build accessory dwelling units. 
-27-0532|8858|543|2027|Sponsor|HB180|H|repealing the prohibition of sanctuary cities and policies.
+27-0530|11708|542|2027|Sponsor||H|establishing a grant program for certain low to moderate income homeowners to build accessory dwelling units. 
 27-0532|11286|543|2027|Sponsor|HB180|H|repealing the prohibition of sanctuary cities and policies.
+27-0532|8858|543|2027|Sponsor|HB180|H|repealing the prohibition of sanctuary cities and policies.
 27-0532|10750|543|2027|Sponsor|HB180|H|repealing the prohibition of sanctuary cities and policies.
 27-0532|10799|543|2027|Prime|HB180|H|repealing the prohibition of sanctuary cities and policies.
 27-0532|10820|543|2027|Sponsor|HB180|H|repealing the prohibition of sanctuary cities and policies.
@@ -1588,6 +1599,7 @@ Providing that there shall be no age limitation for a person to hold the office 
 27-0557|10607|568|2027|Prime|SB147|S|increasing grant funding for students of chartered public schools.
 27-0558|9861|569|2027|Prime||H|relative to training standards and certification for public safety communications personnel.
 27-0559|8986|570|2027|Prime||H|relative to compensation awarded to state employees reinstated by the personnel appeals board.
+27-0561|11672|573|2027|Sponsor||H| prohibiting participation in federal 287(g) immigration programs.
 27-0561|10799|573|2027|Prime||H| prohibiting participation in federal 287(g) immigration programs.
 27-0561|10820|573|2027|Sponsor||H| prohibiting participation in federal 287(g) immigration programs.
 27-0562|815|574|2027|Sponsor||H|relative to electrical safety standards for public sector employees. 
@@ -1615,6 +1627,7 @@ Providing that there shall be no age limitation for a person to hold the office 
 27-0565|11524|577|2027|Prime||H|enabling health care providers to offer certain complementary and alternative health care services.
 27-0565|11762|577|2027|Sponsor||H|enabling health care providers to offer certain complementary and alternative health care services.
 27-0566|8986|578|2027|Sponsor||H|adding and amending certain definitions to statutes governing home education and school money.
+27-0566|9754|578|2027|Sponsor||H|adding and amending certain definitions to statutes governing home education and school money.
 27-0566|10910|578|2027|Prime||H|adding and amending certain definitions to statutes governing home education and school money.
 27-0568|10910|580|2027|Prime||H|modifying the structure, evaluation, and administration of home education programs. 
 27-0569|9905|581|2027|Prime||H|relative to municipal-adopted credit enhancement agreements for qualifying housing projects.
@@ -1939,6 +1952,7 @@ Providing that the right of adults to engage in consensual intimate conduct with
 27-0656|35|668|2027|Sponsor|SB83|S|relative to allowing audio and visual recordings at the New Hampshire youth development center. 
 27-0656|926|668|2027|Prime|SB83|S|relative to allowing audio and visual recordings at the New Hampshire youth development center. 
 27-0656|11463|668|2027|Sponsor|SB83|S|relative to allowing audio and visual recordings at the New Hampshire youth development center. 
+27-0658|11524|670|2027|Sponsor||H|prohibiting individuals from engaging in coercive therapy practices relating to an individual’s sexuality or gender identity.
 27-0658|11760|670|2027|Prime||H|prohibiting individuals from engaging in coercive therapy practices relating to an individual’s sexuality or gender identity.
 27-0659|11463|671|2027|Sponsor|HB132|S|making an appropriation to the Alzheimer's disease and related disorders caregiver respite program.
 27-0659|411|671|2027|Prime|HB132|H|making an appropriation to the Alzheimer's disease and related disorders caregiver respite program.
@@ -1978,6 +1992,7 @@ Providing that the right of adults to engage in consensual intimate conduct with
 27-0670|11898|682|2027|Sponsor|SB177|S|relative to the value of gifts certain commissioners may accept, nonjudicial punishment for members of the New Hampshire national guard, and the national guard enlistment incentive program.
 27-0670|11897|682|2027|Sponsor|SB177|S|relative to the value of gifts certain commissioners may accept, nonjudicial punishment for members of the New Hampshire national guard, and the national guard enlistment incentive program.
 27-0670|11902|682|2027|Sponsor|SB177|S|relative to the value of gifts certain commissioners may accept, nonjudicial punishment for members of the New Hampshire national guard, and the national guard enlistment incentive program.
+27-0671|905|683|2027|Sponsor||H|honoring New Hampshire volunteer canine search and rescue teams and their handlers.
 27-0671|11878|683|2027|Prime||H|honoring New Hampshire volunteer canine search and rescue teams and their handlers.
 27-0672|9272|684|2027|Prime||H|relative to the use of autonomous vehicles by impaired passengers and promoting the manufacturing of autonomous vehicles. 
 27-0673|4437|685|2027|Prime||H|relative to limiting the combined total of impact fees and water and sewer connection fees for certain residential dwelling units. 
@@ -2007,6 +2022,7 @@ Providing that the right of adults to engage in consensual intimate conduct with
 27-0681|10607|693|2027|Prime|SB179|S|requiring firearm safety education in all public schools.
 27-0682|904|694|2027|Prime||H|relative to sustainable funding for 988 call centers.
 27-0682|8749|694|2027|Sponsor||H|relative to sustainable funding for 988 call centers.
+27-0682|11721|694|2027|Sponsor||H|relative to sustainable funding for 988 call centers.
 27-0683|10750|695|2027|Sponsor||H|relative to notice of rent increases in residential rental property. 
 27-0683|679|695|2027|Sponsor||H|relative to notice of rent increases in residential rental property. 
 27-0683|11181|695|2027|Sponsor||H|relative to notice of rent increases in residential rental property. 
@@ -2082,6 +2098,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0711|11134|723|2027|Sponsor||H|relative to motor vehicle dealer licensing requirements.
 27-0711|11291|723|2027|Prime||H|relative to motor vehicle dealer licensing requirements.
 27-0712|579|724|2027|Prime||H|relative to the meaning of "municipality" as applied to the statewide education property tax.
+27-0712|9754|724|2027|Sponsor||H|relative to the meaning of "municipality" as applied to the statewide education property tax.
 27-0712|676|724|2027|Sponsor||H|relative to the meaning of "municipality" as applied to the statewide education property tax.
 27-0713|9058|725|2027|Prime||H|relative to the reimbursement of extradition costs by certain convicted defendants. 
 27-0714|792|726|2027|Sponsor||H|allowing the processing of absentee ballots.
@@ -2138,12 +2155,13 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0725|11897|737|2027|Sponsor||S|permitting cardiac ablation services to be performed in a licensed ambulatory surgical center.
 27-0726|9058|738|2027|Prime||H|prohibiting liquor commission licensees from selling, distributing, furnishing, displaying, advertising, manufacturing, possessing, or allowing the consumption of kratom products. 
 27-0727|10750|739|2027|Prime||H|relative to coverage of removable prosthodontics under the New Hampshire granite advantage health care program.
-27-0728|10700|740|2027|Sponsor||H|relative to the use of artificial intelligence in clinical health care decisions.
+27-0728|10574|740|2027|Sponsor||H|relative to the use of artificial intelligence in clinical health care decisions.
 27-0728|9044|740|2027|Prime||H|relative to the use of artificial intelligence in clinical health care decisions.
-27-0728|10769|740|2027|Sponsor||H|relative to the use of artificial intelligence in clinical health care decisions.
+27-0728|10700|740|2027|Sponsor||H|relative to the use of artificial intelligence in clinical health care decisions.
 27-0728|9089|740|2027|Sponsor||H|relative to the use of artificial intelligence in clinical health care decisions.
-27-0728|11230|740|2027|Sponsor||H|relative to the use of artificial intelligence in clinical health care decisions.
+27-0728|10769|740|2027|Sponsor||H|relative to the use of artificial intelligence in clinical health care decisions.
 27-0728|9093|740|2027|Sponsor||H|relative to the use of artificial intelligence in clinical health care decisions.
+27-0728|11230|740|2027|Sponsor||H|relative to the use of artificial intelligence in clinical health care decisions.
 27-0728|10832|740|2027|Sponsor||H|relative to the use of artificial intelligence in clinical health care decisions.
 27-0729|43|741|2027|Prime|SB86|S|establishing regional climate reports.
 27-0729|687|741|2027|Sponsor|SB86|H|establishing regional climate reports.
@@ -2631,6 +2649,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0878|8531|892|2027|Prime||H|relative to insurance coverage for services provided by dental hygienists.
 27-0878|8749|892|2027|Sponsor||H|relative to insurance coverage for services provided by dental hygienists.
 27-0878|9089|892|2027|Sponsor||H|relative to insurance coverage for services provided by dental hygienists.
+27-0878|10574|892|2027|Sponsor||H|relative to insurance coverage for services provided by dental hygienists.
 27-0878|11894|892|2027|Sponsor||H|relative to insurance coverage for services provided by dental hygienists.
 27-0879|8531|893|2027|Prime||H|establishing a commission to study the feasibility and fiscal effects of a statewide public health coverage program.
 27-0880|10832|894|2027|Prime||H|relative to the confidentiality of medical records that individuals provide to consumer applications, artificial intelligence services, and other consumer services.
@@ -2722,7 +2741,9 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0900|9861|914|2027|Prime||H|establishing the Winnipesaukee River Basin wastewater authority. 
 27-0901|10785|915|2027|Prime||H|relative to OHRV registration fees and making an appropriation to the fish and game department for OHRV registration software.
 27-0902|9874|916|2027|Prime||H|establishing a commission to study waste diversion strategies.
+27-0903|9093|917|2027|Sponsor||H|relative to limited producers and electricity market reforms. 
 27-0903|9923|917|2027|Prime||H|relative to limited producers and electricity market reforms. 
+27-0903|10769|917|2027|Sponsor||H|relative to limited producers and electricity market reforms. 
 27-0903|11847|917|2027|Sponsor||H|relative to limited producers and electricity market reforms. 
 27-0904|11458|918|2027|Prime|SB186|S|relative to tax exempt status for the International Order of Odd Fellows.
 27-0905|35|919|2027|Prime|SB40|S|relative to workers' compensation for firefighters diagnosed with cancer and the presumption that the disease is occupationally related under certain circumstances.  
@@ -2748,6 +2769,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0912|9411|926|2027|Sponsor||H|relative to state aid grants for the protection of sewage disposal facilities. 
 27-0912|10741|926|2027|Prime||H|relative to state aid grants for the protection of sewage disposal facilities. 
 27-0912|11459|926|2027|Sponsor||S|relative to state aid grants for the protection of sewage disposal facilities. 
+27-0913|9923|927|2027|Sponsor||H|enabling gas utilities to engage in converting older heating systems to thermal energy. 
 27-0913|6966|927|2027|Prime||H|enabling gas utilities to engage in converting older heating systems to thermal energy. 
 27-0916|9874|930|2027|Prime|HB145|H|establishing a committee to study the growth of assistive technology businesses and adoption of assistive technologies in New Hampshire.
 27-0916|11644|930|2027|Sponsor|HB145|H|establishing a committee to study the growth of assistive technology businesses and adoption of assistive technologies in New Hampshire.
@@ -2774,6 +2796,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0934|977|948|2027|Sponsor|SB189|H|relative to real estate license accreditation and establishing a commission to study removing the real estate commission from the office of professional licensure and certification. 
 27-0934|9856|948|2027|Sponsor|SB189|S|relative to real estate license accreditation and establishing a commission to study removing the real estate commission from the office of professional licensure and certification. 
 27-0934|10604|948|2027|Sponsor|SB189|S|relative to real estate license accreditation and establishing a commission to study removing the real estate commission from the office of professional licensure and certification. 
+27-0935|905|949|2027|Sponsor||H|relative to the membership of the invasive species committee.
 27-0935|10785|949|2027|Prime||H|relative to the membership of the invasive species committee.
 27-0937|11733|951|2027|Prime||H|establishing a statutory commission to study the feasibility of establishing a park and ride facility off exit 4 on Interstate 93. 
 27-0938|5122|952|2027|Prime||H|relative to failure to license dogs.
@@ -2928,12 +2951,17 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-0984|11895|998|2027|Sponsor|SB107|S|establishing labor inspector positions in the department of labor and making an appropriation therefor. 
 27-0984|11898|998|2027|Prime|SB107|S|establishing labor inspector positions in the department of labor and making an appropriation therefor. 
 27-0985|6966|999|2027|Prime||H|relative to the procurement of non-carbon emitting electric energy and environmental attributes by the department of energy. 
-27-0986|9095|1000|2027|Sponsor||H|relative to protecting consumers by removing barriers created by medical debt.
+27-0985|9093|999|2027|Sponsor||H|relative to the procurement of non-carbon emitting electric energy and environmental attributes by the department of energy. 
+27-0985|9923|999|2027|Sponsor||H|relative to the procurement of non-carbon emitting electric energy and environmental attributes by the department of energy. 
 27-0986|904|1000|2027|Prime||H|relative to protecting consumers by removing barriers created by medical debt.
-27-0986|10766|1000|2027|Sponsor||H|relative to protecting consumers by removing barriers created by medical debt.
+27-0986|9095|1000|2027|Sponsor||H|relative to protecting consumers by removing barriers created by medical debt.
 27-0986|9839|1000|2027|Sponsor||S|relative to protecting consumers by removing barriers created by medical debt.
-27-0986|11704|1000|2027|Sponsor||H|relative to protecting consumers by removing barriers created by medical debt.
+27-0986|10766|1000|2027|Sponsor||H|relative to protecting consumers by removing barriers created by medical debt.
 27-0986|10900|1000|2027|Sponsor||H|relative to protecting consumers by removing barriers created by medical debt.
+27-0986|11286|1000|2027|Sponsor||H|relative to protecting consumers by removing barriers created by medical debt.
+27-0986|11708|1000|2027|Sponsor||H|relative to protecting consumers by removing barriers created by medical debt.
+27-0986|11704|1000|2027|Sponsor||H|relative to protecting consumers by removing barriers created by medical debt.
+27-0986|11721|1000|2027|Sponsor||H|relative to protecting consumers by removing barriers created by medical debt.
 27-0986|11900|1000|2027|Sponsor||S|relative to protecting consumers by removing barriers created by medical debt.
 27-0987|43|1001|2027|Sponsor|SB108|S|relative to the number of employees required to certify a collective bargaining agreement. 
 27-0987|10600|1001|2027|Sponsor|SB108|S|relative to the number of employees required to certify a collective bargaining agreement. 
@@ -2983,8 +3011,9 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-1008|11461|1022|2027|Sponsor||S|relative to park resident purchase of manufactured housing parks.
 27-1008|10741|1022|2027|Prime||H|relative to park resident purchase of manufactured housing parks.
 27-1009|6966|1023|2027|Prime||H|relative to rebuilding the renewable energy fund. 
-27-1009|11767|1023|2027|Sponsor||H|relative to rebuilding the renewable energy fund. 
+27-1009|9093|1023|2027|Sponsor||H|relative to rebuilding the renewable energy fund. 
 27-1009|11286|1023|2027|Sponsor||H|relative to rebuilding the renewable energy fund. 
+27-1009|11767|1023|2027|Sponsor||H|relative to rebuilding the renewable energy fund. 
 27-1010|10762|1024|2027|Prime||H|adopting the recognition of emergency medical services personnel licensure interstate compact. 
 27-1012|11891|1026|2027|Prime||H|relative to vocational and trade education in New Hampshire high schools and expanding career and apprenticeship opportunities.
 27-1014|10741|1028|2027|Prime||H|relative to the purchase of manufactured home parks by private equity. 
@@ -2996,11 +3025,13 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-1019|10910|1033|2027|Sponsor||H|relative to alleged violations of the prohibition on teaching discrimination.
 27-1019|11191|1033|2027|Sponsor||H|relative to alleged violations of the prohibition on teaching discrimination.
 27-1020|10765|1034|2027|Prime||H|relative to the required color of certain vehicle warning lights. 
+27-1020|11291|1034|2027|Sponsor||H|relative to the required color of certain vehicle warning lights. 
 27-1023|411|1037|2027|Sponsor||H|relative to child care licensing and training and making an appropriation therefor. 
 27-1023|8531|1037|2027|Sponsor||H|relative to child care licensing and training and making an appropriation therefor. 
 27-1023|10741|1037|2027|Prime||H|relative to child care licensing and training and making an appropriation therefor. 
 27-1023|10695|1037|2027|Sponsor||H|relative to child care licensing and training and making an appropriation therefor. 
 27-1023|10748|1037|2027|Sponsor||H|relative to child care licensing and training and making an appropriation therefor. 
+27-1023|11672|1037|2027|Sponsor||H|relative to child care licensing and training and making an appropriation therefor. 
 27-1023|11767|1037|2027|Sponsor||H|relative to child care licensing and training and making an appropriation therefor. 
 27-1025|11360|1039|2027|Sponsor||H|relative to organized retail crime.
 27-1025|9895|1039|2027|Sponsor||H|relative to organized retail crime.
@@ -3025,6 +3056,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-1038|579|1052|2027|Prime||H|relative to reproduction of language on New Hampshire historical markers.
 27-1039|10765|1053|2027|Prime||H|establishing a commission to study charitable property tax exemptions in New Hampshire and payment in lieu of taxes. 
 27-1040|684|1054|2027|Prime||H|relative to customer use of refillable containers in food establishments.
+27-1040|11703|1054|2027|Sponsor||H|relative to customer use of refillable containers in food establishments.
 27-1041|11767|1055|2027|Prime||H|relative to asset recovery for child support purposes. 
 27-1042|10678|1056|2027|Prime||H|requiring an annual public report on special education in each school district and allowing school boards to request additional information.
 27-1043|10599|1057|2027|Sponsor|SB133|S|relative to deceptive AI-generated advertising content.
@@ -3185,6 +3217,7 @@ Providing that the mandatory judicial retirement age shall be increased from 70 
 27-1094|11254|1109|2027|Prime||H|relative to rabies vaccines for animals.
 27-1094|11730|1109|2027|Sponsor||H|relative to rabies vaccines for animals.
 27-1095|9874|1110|2027|Prime||H|relative to the restoration of Elizabeth Gurley Flynn's historic marker in the city of Concord.
+27-1095|11524|1110|2027|Sponsor||H|relative to the restoration of Elizabeth Gurley Flynn's historic marker in the city of Concord.
 27-1096|9874|1111|2027|Prime||H|urging the President of the United States to grant a posthumous pardon of Elizabeth Gurley Flynn for her 1953 conviction under the Smith Act.
 27-1097|736|1112|2027|Sponsor|SB138|H|relative to the administration of alcohol concentration and presence of chemical substances tests.
 27-1097|43|1112|2027|Sponsor|SB138|S|relative to the administration of alcohol concentration and presence of chemical substances tests.
@@ -3239,8 +3272,9 @@ Providing that there shall be a 15-year term limit for all supreme court justice
 27-1101|11898|1116|2027|Sponsor|CACR6|S|relating to the New Hampshire supreme court
 Providing that there shall be a 15-year term limit for all supreme court justices and that the justices shall elect whom among them shall serve as chief justice for a 5-year term
 27-1102|43|1117|2027|Sponsor||S|requiring the liquor commission to develop materials, in conjunction with the department of health and human services, relative to identifying and treating alcohol use disorder for distribution in state liquor stores.
-27-1102|10750|1117|2027|Sponsor||H|requiring the liquor commission to develop materials, in conjunction with the department of health and human services, relative to identifying and treating alcohol use disorder for distribution in state liquor stores.
+27-1102|10574|1117|2027|Sponsor||H|requiring the liquor commission to develop materials, in conjunction with the department of health and human services, relative to identifying and treating alcohol use disorder for distribution in state liquor stores.
 27-1102|9999|1117|2027|Prime||H|requiring the liquor commission to develop materials, in conjunction with the department of health and human services, relative to identifying and treating alcohol use disorder for distribution in state liquor stores.
+27-1102|10750|1117|2027|Sponsor||H|requiring the liquor commission to develop materials, in conjunction with the department of health and human services, relative to identifying and treating alcohol use disorder for distribution in state liquor stores.
 27-1102|10820|1117|2027|Sponsor||H|requiring the liquor commission to develop materials, in conjunction with the department of health and human services, relative to identifying and treating alcohol use disorder for distribution in state liquor stores.
 27-1103|11747|1118|2027|Sponsor||H|relative to electioneering prohibitions for vehicles at polling place grounds.
 27-1103|11744|1118|2027|Prime||H|relative to electioneering prohibitions for vehicles at polling place grounds.
@@ -3257,6 +3291,7 @@ Providing that there shall be a 15-year term limit for all supreme court justice
 27-1106|7144|1121|2027|Prime||H|relative to state participation in ibogaine clinical research trials and making an appropriation therefor.
 27-1106|9937|1121|2027|Sponsor||H|relative to state participation in ibogaine clinical research trials and making an appropriation therefor.
 27-1107|8479|1122|2027|Prime||H|relative to restitution for illegal taking or possessing. 
+27-1107|8830|1122|2027|Sponsor||H|relative to restitution for illegal taking or possessing. 
 27-1109|7144|1124|2027|Prime||H|establishing a program in the department of health and human services for the medical use of psilocybin.
 27-1110|10574|1125|2027|Prime||H|honoring Gilmanton's tricentennial. 
 27-1111|926|1126|2027|Sponsor||S|relative to eligibility for and award of tax credits in the economic development zone tax credit program.
@@ -3324,6 +3359,7 @@ Providing that there shall be a 15-year term limit for all supreme court justice
 27-1126|6966|1141|2027|Sponsor||H|relative to default electric energy.
 27-1126|10769|1141|2027|Prime||H|relative to default electric energy.
 27-1127|8479|1142|2027|Prime||H|relative to the divisions within the department of fish and game.
+27-1127|8830|1142|2027|Sponsor||H|relative to the divisions within the department of fish and game.
 27-1129|11041|1144|2027|Prime||H|relative to accessory dwelling units in existing structures. 
 27-1131|10714|1146|2027|Sponsor||H|establishing a voluntary statewide health benefit pool for political subdivisions, relative to pooled risk management programs and collective bargaining, and making an appropriation therefor.
 27-1131|11360|1146|2027|Prime||H|establishing a voluntary statewide health benefit pool for political subdivisions, relative to pooled risk management programs and collective bargaining, and making an appropriation therefor.
@@ -3347,10 +3383,11 @@ Providing that there shall be a 15-year term limit for all supreme court justice
 27-1141|9905|1156|2027|Prime||H|extending the fee required for a replacement driver's license to apply to additional required replacements of driver's licenses. 
 27-1141|11134|1156|2027|Sponsor||H|extending the fee required for a replacement driver's license to apply to additional required replacements of driver's licenses. 
 27-1141|11291|1156|2027|Sponsor||H|extending the fee required for a replacement driver's license to apply to additional required replacements of driver's licenses. 
-27-1142|10857|1157|2027|Sponsor||H|relative to requirements for state, county, or local law enforcement officers participating in federal immigration enforcement. 
+27-1142|9093|1157|2027|Sponsor||H|relative to requirements for state, county, or local law enforcement officers participating in federal immigration enforcement. 
 27-1142|10799|1157|2027|Sponsor||H|relative to requirements for state, county, or local law enforcement officers participating in federal immigration enforcement. 
-27-1142|11134|1157|2027|Sponsor||H|relative to requirements for state, county, or local law enforcement officers participating in federal immigration enforcement. 
+27-1142|10857|1157|2027|Sponsor||H|relative to requirements for state, county, or local law enforcement officers participating in federal immigration enforcement. 
 27-1142|10820|1157|2027|Prime||H|relative to requirements for state, county, or local law enforcement officers participating in federal immigration enforcement. 
+27-1142|11134|1157|2027|Sponsor||H|relative to requirements for state, county, or local law enforcement officers participating in federal immigration enforcement. 
 27-1142|11167|1157|2027|Sponsor||H|relative to requirements for state, county, or local law enforcement officers participating in federal immigration enforcement. 
 27-1142|11463|1157|2027|Sponsor||S|relative to requirements for state, county, or local law enforcement officers participating in federal immigration enforcement. 
 27-1143|11191|1158|2027|Prime||H|requiring all public school boards and boards of trustees of chartered public schools to develop and adopt policies governing the use of artificial intelligence in schools. 
@@ -3589,6 +3626,7 @@ Providing that there shall be a 15-year term limit for all supreme court justice
 27-1234|10980|1253|2027|Prime||H|clarifying the requirements for the instruction of personal finance literacy relative to the substantive educational content of an adequate education and adding the instruction of life skills to such required educational content.
 27-1234|684|1253|2027|Sponsor||H|clarifying the requirements for the instruction of personal finance literacy relative to the substantive educational content of an adequate education and adding the instruction of life skills to such required educational content.
 27-1234|10604|1253|2027|Sponsor||S|clarifying the requirements for the instruction of personal finance literacy relative to the substantive educational content of an adequate education and adding the instruction of life skills to such required educational content.
+27-1234|11673|1253|2027|Sponsor||H|clarifying the requirements for the instruction of personal finance literacy relative to the substantive educational content of an adequate education and adding the instruction of life skills to such required educational content.
 27-1234|11846|1253|2027|Sponsor||H|clarifying the requirements for the instruction of personal finance literacy relative to the substantive educational content of an adequate education and adding the instruction of life skills to such required educational content.
 27-1235|11134|1254|2027|Prime||H|establishing a committee to study the process of de novo criminal appeals from the circuit court.
 27-1236|779|1255|2027|Prime||H|relative to accessory commercial units in residential zones.
@@ -3674,6 +3712,7 @@ Providing that slavery and involuntary servitude shall be prohibited in the stat
 27-1274|43|1294|2027|Sponsor||S|relative to the use of genetic information for insurance purposes.
 27-1274|11181|1294|2027|Sponsor||H|relative to the use of genetic information for insurance purposes.
 27-1274|679|1294|2027|Sponsor||H|relative to the use of genetic information for insurance purposes.
+27-1274|9999|1294|2027|Sponsor||H|relative to the use of genetic information for insurance purposes.
 27-1274|10574|1294|2027|Prime||H|relative to the use of genetic information for insurance purposes.
 27-1274|10820|1294|2027|Sponsor||H|relative to the use of genetic information for insurance purposes.
 27-1275|450|1295|2027|Sponsor||H|relative to the membership of the New Hampshire law enforcement accreditation commission.
@@ -3686,6 +3725,7 @@ Providing that slavery and involuntary servitude shall be prohibited in the stat
 27-1275|11900|1295|2027|Sponsor||S|relative to the membership of the New Hampshire law enforcement accreditation commission.
 27-1277|10574|1297|2027|Prime||H|creating a bypass mechanism for health insurer step therapy protocols when medically necessary.
 27-1278|10910|1298|2027|Prime||H|establishing the New Hampshire school-to-home literacy program and making an appropriation therefor.
+27-1278|11167|1298|2027|Sponsor||H|establishing the New Hampshire school-to-home literacy program and making an appropriation therefor.
 27-1278|11218|1298|2027|Sponsor||H|establishing the New Hampshire school-to-home literacy program and making an appropriation therefor.
 27-1279|720|1299|2027|Prime||H|relative to training regarding behavioral health crisis responses by law enforcement agencies.
 27-1279|10896|1299|2027|Sponsor||H|relative to training regarding behavioral health crisis responses by law enforcement agencies.
@@ -3724,6 +3764,7 @@ Providing that certain exceptions may be made by the legislature for child witne
 27-1301|9950|1320|2027|Prime||H|repealing to the statewide education property tax and establishing a committee to study alternative funding methods for public education and how to reduce reliance on local real estate property taxes.
 27-1302|11680|1321|2027|Prime||H|urging New Hampshire's congressional delegation to make various funding changes to certain federal education programs and priorities.
 27-1303|4437|1322|2027|Prime||H|relative to recusal for conflict of interest for members of the general court. 
+27-1304|9999|1323|2027|Sponsor||H|relative to local tax cap override and rescission mechanisms.
 27-1304|11171|1323|2027|Prime||H|relative to local tax cap override and rescission mechanisms.
 27-1305|9059|1324|2027|Prime||H|prohibiting future expansion of charter schools.
 27-1306|11291|1325|2027|Prime||H|establishing the offense of  infliction of serious bodily injury or death to vulnerable road user and defining the term "vulnerable road user".
@@ -4027,8 +4068,11 @@ Providing that certain exceptions may be made by the legislature for child witne
 27-1495|11902|1517|2027|Prime|SB126|S|relative to placement of health care professionals by nurse staffing agencies.
 27-1496|10769|1518|2027|Prime||H|prohibiting employers from using artificial intelligence to obtain union organization information. 
 27-1497|8613|1519|2027|Prime||H|relative to notice and hearing requirements for nonpublic sessions concerning reputation under the right-to-know law. 
-27-1500|9905|1522|2027|Sponsor||H|providing a cost of living adjustment for certain state retirees.
+27-1500|9093|1522|2027|Sponsor||H|providing a cost of living adjustment for certain state retirees.
+27-1500|8858|1522|2027|Sponsor||H|providing a cost of living adjustment for certain state retirees.
+27-1500|9097|1522|2027|Sponsor||H|providing a cost of living adjustment for certain state retirees.
 27-1500|10814|1522|2027|Prime||H|providing a cost of living adjustment for certain state retirees.
+27-1500|9905|1522|2027|Sponsor||H|providing a cost of living adjustment for certain state retirees.
 27-1502|11524|1524|2027|Prime||H|relative to a basic needs living wage and the minimum wage. 
 27-1504|10820|1526|2027|Prime||H|relative to liability for revocation of conditional discharge.
 27-1505|9097|1527|2027|Prime||H|relative to recording liens and name changes of property owners and lienholders.
@@ -4061,6 +4105,7 @@ Providing that certain exceptions may be made by the legislature for child witne
 27-1523|679|1546|2027|Prime||H|relative to supplemental disability insurance for New Hampshire residents with childhood-onset diseases.
 27-1524|679|1547|2027|Prime||H|requiring continuation of health insurance for patients with serious or terminal illness who elect to participate in clinical trials.
 27-1525|679|1548|2027|Prime||H|requiring health insurance coverage for rapid genome sequencing and related genomic care and relative to continuity of family health coverage.
+27-1527|8858|1550|2027|Sponsor||H|making an appropriation for the city of Concord for services provided to state facilities. 
 27-1527|411|1550|2027|Prime||H|making an appropriation for the city of Concord for services provided to state facilities. 
 27-1527|8564|1550|2027|Sponsor||H|making an appropriation for the city of Concord for services provided to state facilities. 
 27-1528|10814|1551|2027|Prime||H|relative to employer liability for wages owed to employees. 

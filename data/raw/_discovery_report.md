@@ -1,6 +1,6 @@
 # NH dynamicdatadump discovery report
 
-Generated 2026-12-25T09:00:27+00:00
+Generated 2026-12-26T08:39:32+00:00
 
 ## Directory index
 
@@ -9,7 +9,7 @@ Generated 2026-12-25T09:00:27+00:00
 - /misc/General%20Court%20Harassment%20Policy%20and%20Addendum-1%202020.pdf
 - /misc/State House Complex Public Conduct Policy 2023.pdf
 
-_Files last pulled from the General Court: 2026-12-25T09:00:27+00:00._
+_Files last pulled from the General Court: 2026-12-26T08:39:32+00:00._
 
 ## LSRs.txt
 
@@ -107,8 +107,8 @@ one row per legislative service request / bill in the current session
 
 sponsor rows with bill-page document id and title
 
-- bytes: 552,685; rows: 4,141; sha256: b5d1f96c15a9e5ab
-- field-count histogram: 8: 4088, 1: 53
+- bytes: 558,614; rows: 4,186; sha256: 6624d3edde0a2707
+- field-count histogram: 8: 4133, 1: 53
 
 
 ```
@@ -165,22 +165,22 @@ docket actions (one row per action)
 
 sponsors in sequence, with prime flag
 
-- bytes: 70,495; rows: 3,558; sha256: 67bdb3e8ef3a1368
-- field-count histogram: 5: 3558
+- bytes: 71,641; rows: 3,616; sha256: a46cbc8652620d84
+- field-count histogram: 5: 3616
 
 
 ```
 [0]=2027
-[1]=652
-[2]=7
+[1]=899
+[2]=6
 [3]=35
 [4]=0
 ```
 
 ```
 [0]=2027
-[1]=586
-[2]=6
+[1]=652
+[2]=7
 [3]=35
 [4]=0
 ```
@@ -320,7 +320,7 @@ Session years: {'2027': 353}
 
 ## Parse: LsrsOnly.txt
 
-{"lines": 4141, "records": 4088, "expected_fields": 8, "joined": 48, "irregular": 0}
+{"lines": 4186, "records": 4133, "expected_fields": 8, "joined": 48, "irregular": 0}
 
 
 ## Parse: Docket.txt
@@ -379,7 +379,7 @@ Session years: {'2027': 358}
 
 ## Parse: LsrSponsors.txt
 
-{"lines": 3558, "records": 3558, "expected_fields": 5, "joined": 0, "irregular": 0}
+{"lines": 3616, "records": 3616, "expected_fields": 5, "joined": 0, "irregular": 0}
 
 
 ## Parse: RollCallSummary.txt
