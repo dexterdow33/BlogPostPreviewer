@@ -332,7 +332,7 @@
 9272|Roy|Terry|W|H|4076|8|31|R|252 South Road||Deerfield|NH|03037-1702|Terry.Roy@gc.nh.gov
 499|Katsiantonis|Tommy||H|3087|6|39|D|45 Glen Bloom Drive||Manchester|NH|03109-5062|Tommy.Katsiantonis@gc.nh.gov
 8331|Lascelles|Richard|W.|H|4094|6|14|R|236 Charles Bancroft Highway||Litchfield|NH|03052-2309|richard.lascelles@gc.nh.gov
-8564|Richards|Beth|S.|H|4043|7|17|D|3 Willard Street||Concord|NH|03303-3509|bethrichardsforward3@gmail.com
+8564|Richards|Beth|S.|H|4043|7|17|D|3 Willard Street||Concord|NH|03303-3509|Beth.Richards@gc.nh.gov
 7144|Moffett|Michael|I|H|4051|7|4|R|144 Greenview Drive||Loudon|NH|03307-1145|michael.moffett@gc.nh.gov
 8516|MacKenzie|Mark|S|H|4091|6|40|D|319 West Erie Street||Manchester|NH|03102-5058|Mark.MacKenzie@gc.nh.gov
 9839|Prentiss|Suzanne|M.|S||5|5|D|107 North Main Street|State House, Room 115|Concord|NH|03301|Suzanne.Prentiss@gc.nh.gov
@@ -348,7 +348,7 @@
 4998|Gilmore|Gary|R|H|2095|9|16|D|39 Middle Road||Dover|NH|03820-4168|Gary.Gilmore@gc.nh.gov
 8531|Beaudoin|Lisa|D|H|1029|7|18|D|4 Park Street #308||Concord|NH|03301-6313|Lisa.Beaudoin@gc.nh.gov
 11619|Schaefer|Amber||H|3099|1|1|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Amber.Schaefer@gc.nh.gov
-8830|Egan|Timothy|T.|H|3078|5|1|D||||NH||Timothy.Egan@gc.nh.gov
+8830|Egan|Timothy|T.|H|3078|5|1|D|220 Jesseman Road||Sugar Hill|NH|03586-4236|Timothy.Egan@gc.nh.gov
 9416|Erf|Keith||H|5026|6|28|R|PO Box 338||Weare|NH|03281-0338|Keith.Erf@gc.nh.gov
 9089|Murphy|Nancy|A|H|3089|6|12|D|20 Brenda Lane||Merrimack|NH|03054-2508|Nancy.Murphy@gc.nh.gov
 9095|Murray|Megan|A|H|1007|6|37|D|State House–House Member Mail|107 North Main Street|Concord|NH|03301|Megan.Murray@gc.nh.gov
@@ -382,7 +382,7 @@
 10209|Hayward|Marcia|J|H|4042|1|5|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Marcia.Hayward@gc.nh.gov
 8551|Messner|Kate||H|2084|6|13|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Kate.Messner@gc.nh.gov
 8007|Farley|Michael|J|H|3060|6|15|D|83 Constant Street||Manchester|NH|03103-3810|Michael.Farley@gc.nh.gov
-7782|Allen|W. Gordon||H|1014|6|30|D|21 Summer Street| |Antrim|NH|03440-3608|Gordon.Allen@gc.nh.gov
+7782|Allen|William|Gordon|H|1014|6|30|D|21 Summer Street| |Antrim|NH|03440-3608|Gordon.Allen@gc.nh.gov
 11524|Butler|Billie||H|4068|9|12|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|
 11691|McEwen|Janet||H|2033|6|30|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Janet.McEwen@gc.nh.gov
 10210|Hoehn|Samuel|David|H|5031|4|1|R|PO Box 161||Lancaster|NH|03584-0161|Sam.Hoehn@gc.nh.gov
