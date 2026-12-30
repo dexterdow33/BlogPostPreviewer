@@ -1,3 +1,4 @@
+2027|0249|urging the United States Congress to authorize and direct the issuance of the Armed Forces Expeditionary Medal to veterans who served in Honduras from 1981 through 1992.|S|16|0|0|0|27-0249|SCR 0001|SCR1||MIL||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S06||||||0|0|
 2027|0283|relative to threats or bribes to coaches, officials, and student-athletes related to the outcome of or performance in a sporting event.|S|2|0|1|0|27-0283|SB  0018|SB18||CCP||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/09/2026|||0|03|S10||||||0|0|
 2027|0304|relative to appeals of suspensions or revocations of hotel operator licenses.|S|2|0|0|0|27-0304|SB  0025|SB25||TAS||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/09/2026|||0|03|S06||||||0|0|
 2027|0323|requiring information for the suicide and crisis lifeline to be included on all receipts from purchases at state liquor stores.|S|2|0|0|0|27-0323|SB  0046|SB46||LAB||||||||0|S37|S37|1/6/2027 12:00:00 AM|02|12/14/2026|||0|03|S37||||||0|0|
@@ -19,6 +20,7 @@
 2027|0461|permitting qualifying patients and designated caregivers to cultivate cannabis for therapeutic use.|H|1|0|0|0|27-0461|HB  0127|HB127||PMH|H09|H09|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H09||||||0|0|
 2027|0752|designating the hoary bat, Lasiurus cinereus, as the state bat.|S|2|0|0|0|27-0752|SB  0087|SB87||ANI||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S06||||||0|0|
 2027|0792|requiring municipalities to allow multi-family dwelling units in mixed-use development zoning districts.|S|2|0|0|0|27-0792|SB  0089|SB89||ZAP||||||||0|S43|S43|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S43||||||0|0|
+2027|0806|relative to the right to cure an unlawful discriminatory practice. |S|2|0|0|0|27-0806|SB  0264|SB264||DIS||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S10||||||0|0|
 2027|0004|increasing the percentage of revenue deposited in the education trust fund from the business profits tax.|H|1|0|1|0|27-0004|HB  0118|HB118||TAL|H28|H28|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H28||||||0|0|
 2027|0327|relative to the administration of the radiological health program.|S|2|0|0|0|27-0327|SB  0056|SB56||PMH||||||||0|S26|S26|1/6/2027 12:00:00 AM|02||||0|03|S26||||||0|0|
 2027|0345|requiring businesses that allow automatic renewal or service offers online to also allow a consumer to terminate that renewal or continuous service online with immediate effect.|H|1|0|0|0|27-0345|HB  0061|HB61||BAI|H43|H43|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H43||||||0|0|
@@ -80,6 +82,7 @@
 2027|1358|relative to hemp-derived products containing THC.|S|2|0|1|0|27-1358|SB  0166|SB166||CCP||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S10||||||0|0|
 2027|1411|extending the carbon sequestration program study commission and expanding its duties to include data center demand for forest carbon credits. |S|2|0|0|0|27-1411|SB  0042|SB42||TAS||||||||0|S38|S38|1/6/2027 12:00:00 AM|02|12/10/2026|||0|03|S38||||||0|0|
 2027|1284|relative to requirements for septic system evaluations for waterfront property transfers.|S|2|0|1|0|27-1284|SB  0155|SB155||ENA||||||||0|S38|S38|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S38||||||0|0|
+2027|1354|clarifying that the authority of enforcement officers of the department of safety or law enforcement agents to demand the submission of certain documents relative to the enforcement of motor carrier rules is limited to certain circumstances. |S|2|0|0|0|27-1354|SB  0265|SB265||MOT||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S10||||||0|0|
 2027|1484|relative to assault against municipal and school district election officers.|S|2|0|1|0|27-1484|SB  0125|SB125||ELE||||||||0|S92|S92|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S92||||||0|0|
 2027|1137|authorizing the issuance of disaster relief and emergency assistance bonds relative to New Hampshire's critical transportation infrastructure. |S|2|0|1|0|27-1137|SB  0206|SB206||TRA||||||||0|S16|S16|1/6/2027 12:00:00 AM|02|12/28/2026|||0|03|S16||||||0|0|
 2027|1245|relative to Medicaid reimbursement rates for case management services.|S|2|0|1|0|27-1245|SB  0109|SB109||WMM||||||||0|S26|S26|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S26||||||0|0|
@@ -122,7 +125,9 @@
 2027|0600|increasing the allowable vessel length for 16- and 17-year-old commercial vessel operators. |H|1|0|0|0|27-0600|HB  0155|HB155||WAN|H22|H22|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H22||||||0|0|
 2027|0619|relative to the rights of individuals with disabilities to receive public services in integrated settings.|S|2|0|1|0|27-0619|SB  0173|SB173||DIS||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S10||||||0|0|
 2027|0621|increasing the amount of money transferred to the affordable housing fund each year from real estate transfer tax revenues and making an appropriation to the housing champion designation and grant program fund.|S|2|1|1|0|27-0621|SB  0174|SB174||PRP||||||||0|S07|S07|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S07||||||0|0|
+2027|0623|relative to meeting requirements for condominium associations. |S|2|0|0|0|27-0623|SB  0256|SB256||PRP||||||||0|S37|S37|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S37||||||0|0|
 2027|0632|relative to the state fire code. |S|2|0|0|0|27-0632|SB  0175|SB175||OCC||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S06||||||0|0|
+2027|0657|authorizing the Greater Concord Chamber of Commerce, or its successor entity, to install and maintain an advertising device near exit 12 North on Interstate 93.|S|2|0|1|0|27-0657|SB  0260|SB260||TRA||||||||0|S16|S16|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S16||||||0|0|
 2027|0033|prohibiting tier III criminal offenders from being present in designated child safety zones absent a legitimate purpose.|H|1|0|1|0|27-0033|HB  0116|HB116||CCP|H26|H26|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H26||||||0|0|
 2027|0493|relative to establishing a New Hampshire-Japan trade council.|S|2|0|0|0|27-0493|SB  0034|SB34||FED||||||||0|S37|S37|1/6/2027 12:00:00 AM|02|12/10/2026|||0|03|S37||||||0|0|
 2027|0533|relative to the voter registration checklist and deadlines.|S|2|0|1|0|27-0533|SB  0070|SB70||ELE||||||||0|S92|S92|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S92||||||0|0|
@@ -149,6 +154,7 @@
 2027|0406|relative to declarations of candidacy for state and federal offices.|H|1|0|0|0|27-0406|HB  0171|HB171||ELE|H36|H36|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H36||||||0|0|
 2027|0414|relative to free admission to state parks for recipients of means-tested public assistance.|S|2|0|1|0|27-0414|SB  0143|SB143||PAR||||||||0|S38|S38|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S38||||||0|0|
 2027|0452|classifying 7-hydroxymitragynine, mitragynine pseudoindoxyl, MGM-15, and MGM-16 as schedule I controlled drugs.|H|1|0|1|0|27-0452|HB  0174|HB174||CCP|H09|H09|1/6/2027 12:00:00 AM|02||3/4/2027 12:00:00 AM||0||||||||0|02|H09||||||0|0|
+2027|0475|adopting the Uniform Unincorporated Nonprofit Association Act.|S|2|0|1|0|27-0475|SB  0253|SB253||BAI||||||||0|S37|S37|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S37||||||0|0|
 2027|0481|authorizing health care providers to provide certain preventive prebirth care.|S|2|0|1|0|27-0481|SB  0145|SB145||PMH||||||||0|S26|S26|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S26||||||0|0|
 2027|0487|relative to the first for veterans program.|S|2|0|0|0|27-0487|SB  0032|SB32||MIL||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/10/2026|||0|03|S06||||||0|0|
 2027|0489|relative to the funding for ordering the national guard into active state service.|S|2|0|0|0|27-0489|SB  0067|SB67||MIL||||||||0|S07|S07|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S07||||||0|0|
@@ -160,6 +166,7 @@
 2027|0290|adopting the respiratory care interstate compact.|S|2|0|0|0|27-0290|SB  0054|SB54||OCC||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/16/2026|||0|03|S06||||||0|0|
 2027|0299|relative to the offense of changing marks on firearms.|S|2|0|1|0|27-0299|SB  0045|SB45||CCP||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/14/2026|||0|03|S10||||||0|0|
 2027|0622|renaming the Route 108 bridge between Newfields and Stratham to "The William (Bill) Tebo United States Submarine Veterans of World War II Memorial Bridge".|S|2|0|0|0|27-0622|SB  0035|SB35||MEM||||||||0|S16|S16|1/6/2027 12:00:00 AM|02|12/10/2026|||0|03|S16||||||0|0|
+2027|0653|relative to the mechanical licensing board. |S|2|0|0|0|27-0653|SB  0259|SB259||OCC||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S06||||||0|0|
 2027|0656|relative to allowing audio and visual recordings at the New Hampshire youth development center. |S|2|0|0|0|27-0656|SB  0083|SB83||CHI||||||||0|S26|S26|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S26||||||0|0|
 2027|0666|defining and requiring trip tickets to track primary forest products and establishing penalties for violations of trip ticket requirements.|S|2|0|1|0|27-0666|SB  0176|SB176||ENC||||||||0|S38|S38|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S38||||||0|0|
 2027|0114|allowing subdivision regulations concerning water supply.|H|1|0|0|0|27-0114|HB  0085|HB85||ZAP|H22|H22|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H22||||||0|0|
@@ -176,6 +183,7 @@
 2027|0616|establishing a New Hampshire prison education partnership for the department of corrections, the university of New Hampshire, and the community college system of New Hampshire, and making an appropriation therefor.|S|2|1|1|0|27-0616|SB  0172|SB172||CCP||||||||0|S05|S05|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S05||||||0|0|
 2027|0362|permitting bicyclists to treat stop signs as yield signs and stop lights as stop signs.|H|1|0|0|0|27-0362|HB  0167|HB167||MOT|H27|H27|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H27||||||0|0|
 2027|0436|repealing the limitation of actions against firearm manufacturers and federal firearms licensees for certain design features.|H|1|0|0|0|27-0436|HB  0126|HB126||CIV|H10|H10|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H10||||||0|0|
+2027|0498|modifying the payment of costs relative to the production of records by public bodies or agencies under the right-to-know law. |S|2|0|0|0|27-0498|SB  0127|SB127||RTK||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S10||||||0|0|
 2027|0499|allowing the department of environmental services to sell lots around Lake Francis to leaseholders. |S|2|0|1|0|27-0499|SB  0128|SB128||PRP||||||||0|S38|S38|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S38||||||0|0|
 2027|0537|relative to background checks for licensed dietitians and adopting the dietitian licensure compact.|H|1|0|0|0|27-0537|HB  0181|HB181||OCC|H07|H07|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H07||||||0|0|
 2027|0573|amending the candidate nomination and filing deadlines to adhere to the new state primary schedule. |H|1|0|0|0|27-0573|HB  0184|HB184||ELE|H36|H36|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H36||||||0|0|
@@ -183,6 +191,7 @@
 2027|0587|making technical corrections to certain state building code laws. |S|2|0|0|0|27-0587|SB  0074|SB74||ZAP||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S06||||||0|0|
 2027|0615|establishing a uniform tax on solar energy and energy storage systems. |S|2|0|1|0|27-0615|SB  0171|SB171||ENU||||||||0|S17|S17|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S17||||||0|0|
 2027|0780|relative to the retention of patient identification by licensed hospitals. |S|2|0|0|0|27-0780|SB  0049|SB49||PMH||||||||0|S26|S26|1/6/2027 12:00:00 AM|02|12/14/2026|||0|03|S26||||||0|0|
+2027|0795|allowing a fixed indemnity benefit for preventative care within an accident-only policy.|S|2|0|1|0|27-0795|SB  0263|SB263||INS||||||||0|S37|S37|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S37||||||0|0|
 2027|0808|relative to the penalty for the offense of domestic violence.|S|2|0|1|0|27-0808|SB  0039|SB39||CCP||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/10/2026|||0|03|S10||||||0|0|
 2027|0810|relative to certain changes to definitions of alcoholic beverages, liquor licenses and fees, and enforcement, requirements, and penalties. |S|2|0|0|0|27-0810|SB  0183|SB183||LAB||||||||0|S37|S37|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S37||||||0|0|
 2027|0811|adding prosecutors to critical incident stress management and crisis intervention services.|S|2|0|0|0|27-0811|SB  0052|SB52||POL||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/14/2026|||0|03|S06||||||0|0|
@@ -205,6 +214,7 @@
 2027|0541|relative to amendment of contracts between health carriers and participating providers or facilities.|H|1|0|0|0|27-0541|HB  0129|HB129||INS|H43|H43|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H43||||||0|0|
 2027|0556|relative to the approval of inland fishery administrative rules by the fish and game commission.|H|1|0|0|0|27-0556|HB  0182|HB182||FNG|H42|H42|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H42||||||0|0|
 2027|0625|relative to the Peverly Hill Road Complete Streets Project and the release of certain conservation land in the city of Portsmouth. |S|2|0|1|0|27-0625|SB  0097|SB97||ENC||||||||0|S16|S16|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S16||||||0|0|
+2027|0630|relative to manufactured and pre-build homes in residential zones. |S|2|0|0|0|27-0630|SB  0258|SB258||ZAP||||||||0|S43|S43|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S43||||||0|0|
 2027|0637|relative to administrative review and approval of certain site plans and subdivisions.|S|2|0|0|0|27-0637|SB  0078|SB78||ZAP||||||||0|S92|S92|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S92||||||0|0|
 2027|0020|relative to cruelty to livestock. |H|1|0|0|0|27-0020|HB  0117|HB117||ANI|H06|H06|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H06||||||0|0|
 2027|0464|relating to sheriffsProviding that there shall be no age limitation for a person to hold the office of county sheriff|S|13|0|0|0|27-0464|CACR0002|CACR2||CAC||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/10/2026|||0|03|S10||||||0|0|
@@ -213,11 +223,13 @@
 2027|0326|relative to sexual assault offenses against persons under the influence of alcohol, drugs, or other intoxicating substances.|H|1|0|1|0|27-0326|HB  0101|HB101||CCP|H26|H26|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H26||||||0|0|
 2027|0508|reestablishing the commission to study revenue alternatives to the road toll, road toll registration charges, and revenue alternatives to vehicle registration fees to fund highway and bridge improvements.|H|1|0|0|0|27-0508|HB  0179|HB179||STG|H20|H20|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H20||||||0|0|
 2027|0618|relative to the disclosure of residential real property listings on nonpublic networks. |S|2|0|0|0|27-0618|SB  0160|SB160||OCC||||||||0|S43|S43|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S43||||||0|0|
+2027|0626|extending the taxation and regulation of tobacco products to include nicotine-analagous products.|S|2|0|1|0|27-0626|SB  0257|SB257||TAS||||||||0|S17|S17|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S17||||||0|0|
 2027|0665|relative to the administration of the controlled drug prescription health and safety program.|S|2|0|0|0|27-0665|SB  0084|SB84||PMH||||||||0|S26|S26|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S26||||||0|0|
 2027|0668|relative to administrative penalties for invasive species violations. |H|1|0|0|0|27-0668|HB  0186|HB186||ENC|H06|H06|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H06||||||0|0|
 2027|0679|making appropriations to the department of health and human services to support community housing options for individuals suffering from mental illness.|S|2|0|1|0|27-0679|SB  0119|SB119||PMH||||||||0|S07|S07|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S07||||||0|0|
 2027|0093|urging the legislature to adequately fund public education.|H|4|0|0|0|27-0093|HR  0008|HR8||EDF|H62|H62|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H62||||||0|0|
 2027|0094|repealing the legislature's declaration of authority over public education.|H|1|0|0|0|27-0094|HB  0052|HB52||EDF|H10|H10|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H10||||||0|0|
+2027|1530|relative to the renomination of teachers.|S|2|0|0|0|27-1530|SB  0266|SB266||EDG||||||||0|S05|S05|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S05||||||0|0|
 2027|1591|Recording House Sessions and the Permanent Journal.|H|4|0|0|0|27-1591|HR  0002|HR2|||H29|H29|12/2/2026 12:00:00 AM|10||12/2/2026 12:00:00 AM|12/2/2026 12:00:00 AM|0||||||||0|04|||||||0|0|
 2027|1594|Legislative salary and mileage payments.|H|4|0|0|0|27-1594|HR  0005|HR5|||H29|H29|12/2/2026 12:00:00 AM|10||12/2/2026 12:00:00 AM|12/2/2026 12:00:00 AM|0||||||||0|04|||||||0|0|
 2027|0049|relative to the professional title used by a licensed chiropractor.|H|1|0|1|0|27-0049|HB  0093|HB93||OCC|H07|H07|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H07||||||0|0|
@@ -238,6 +250,7 @@
 2027|0627|imposing criminal penalties for mechanical licensing violations and enabling electronic appearances and signatures for administrative warrants. |S|2|0|1|0|27-0627|SB  0077|SB77||OCC||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S10||||||0|0|
 2027|0008|relative to PFAS facility liability.|H|1|0|1|0|27-0008|HB  0119|HB119||ENA|H10|H10|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H10||||||0|0|
 2027|0652|relative to quorum and compensation for certain professional boards, the duration of guardian ad litem licenses, the collection of workforce data, and program approval for nursing licenses. |S|2|0|0|0|27-0652|SB  0161|SB161||OCC||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S06||||||0|0|
+2027|0662|relative to unauthorized camping on private property.|S|2|0|1|0|27-0662|SB  0261|SB261||CCP||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S10||||||0|0|
 2027|0670|relative to the value of gifts certain commissioners may accept, nonjudicial punishment for members of the New Hampshire national guard, and the national guard enlistment incentive program.|S|2|0|0|0|27-0670|SB  0177|SB177||MIL||||||||0|S06|S06|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S06||||||0|0|
 2027|0675|relative to charitable gaming oversight and regulations.  |S|2|0|1|0|27-0675|SB  0178|SB178||GAM||||||||0|S17|S17|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S17||||||0|0|
 2027|0681|requiring firearm safety education in all public schools.|S|2|0|1|0|27-0681|SB  0179|SB179||EDG||||||||0|S05|S05|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S05||||||0|0|
@@ -299,6 +312,7 @@
 2027|0210|designating a portion of local highway for off-highway recreational vehicle usage.|H|1|0|0|0|27-0210|HB  0107|HB107||FNG|H22|H22|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H22||||||0|0|
 2027|0250|relative to a state parks pass program for community mental health centers. |S|2|0|1|0|27-0250|SB  0050|SB50||PAR||||||||0|S38|S38|1/6/2027 12:00:00 AM|02|12/14/2026|||0|03|S38||||||0|0|
 2027|0252|directing the state conservation committee to implement the conservation district climate resilience grant program and making an appropriation therefor.|S|2|1|1|0|27-0252|SB  0013|SB13||ENC||||||||0|S38|S38|1/6/2027 12:00:00 AM|02|12/09/2026|||0|03|S38||||||0|0|
+2027|0258|establishing the school-to-home literacy program and the school-to-home literacy fund, and making an appropriation therefor.|S|2|1|1|0|27-0258|SB  0252|SB252||EDG||||||||0|S05|S05|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S05||||||0|0|
 2027|0490|relative to state sponsored life insurance for members of the national guard. |S|2|0|0|0|27-0490|SB  0048|SB48||MIL||||||||0|S37|S37|1/6/2027 12:00:00 AM|02|12/14/2026|||0|03|S37||||||0|0|
 2027|0644|establishing a committee to study options for family members of intentional homicide victims where the department of justice does not file charges in a case.|S|2|0|0|0|27-0644|SB  0080|SB80||CCP||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S10||||||0|0|
 2027|0738|relative to health carrier recordkeeping requirements in utilization review, including specifications regarding the use of artificial intelligence. |H|1|0|0|0|27-0738|HB  0189|HB189||PMH|H43|H43|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H43||||||0|0|
@@ -314,8 +328,10 @@
 2027|0012|relative to the disclosure of rights and responsibilities during the sale of a mobile home in a mobile home park.|H|1|0|0|0|27-0012|HB  0056|HB56||PRP|H64|H64|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H64||||||0|0|
 2027|0069|relative to impeding, threatening, or harassing first responders.|H|1|0|1|0|27-0069|HB  0104|HB104||CCP|H26|H26|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H26||||||0|0|
 2027|0254|limiting the game dates available to charities at gaming facilities.|S|2|0|0|0|27-0254|SB  0024|SB24||GAM||||||||0|S17|S17|1/6/2027 12:00:00 AM|02|12/11/2026|||0|03|S17||||||0|0|
+2027|0542|relative to unincorporated autonomous organizations.|S|2|0|1|0|27-0542|SB  0254|SB254||BAI||||||||0|S37|S37|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S37||||||0|0|
 2027|0551|making technical corrections to the applicability of various tax statutes.|S|2|0|0|0|27-0551|SB  0072|SB72||TAS||||||||0|S17|S17|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S17||||||0|0|
 2027|0604|relative to reinstatement of employees who sustain compensable workplace injuries.|H|1|0|0|0|27-0604|HB  0131|HB131||WCU|H11|H11|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H11||||||0|0|
+2027|0608|allowing alternative treatment centers to operate for profit.|S|2|0|1|0|27-0608|SB  0255|SB255||PMH||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S10||||||0|0|
 2027|0663|relative to qualifying medical conditions for the therapeutic cannabis program.|S|2|0|0|0|27-0663|SB  0037|SB37||PMH||||||||0|S26|S26|1/6/2027 12:00:00 AM|02|12/10/2026|||0|03|S26||||||0|0|
 2027|0087|relative to the renewal of free-to-pay or paid subscription services and business practices related thereto.|H|1|0|1|0|27-0087|HB  0135|HB135||BAI|H43|H43|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H43||||||0|0|
 2027|0120|relative to the conditions for, and procedures for the adoption of, the elderly tax exemption.|H|1|0|0|0|27-0120|HB  0084|HB84||TAS|H18|H18|1/6/2027 12:00:00 AM|02||3/4/2027 12:00:00 AM||0||||||||0|02|H18||||||0|0|
@@ -386,6 +402,7 @@
 2027|0253|relative to the regulation and taxation of agrivoltaics. |S|2|0|1|0|27-0253|SB  0092|SB92||ENU||||||||0|S38|S38|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S38||||||0|0|
 2027|0265|relative to commodity-based event contract markets.|S|2|0|1|0|27-0265|SB  0063|SB63||GAM||||||||0|S37|S37|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S37||||||0|0|
 2027|0647|relative to military recruiter access in schools.|S|2|0|0|0|27-0647|SB  0081|SB81||MIL||||||||0|S05|S05|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S05||||||0|0|
+2027|0689|relative the confidentiality of divorce records. |S|2|0|0|0|27-0689|SB  0262|SB262||DOM||||||||0|S10|S10|1/6/2027 12:00:00 AM|02|12/29/2026|||0|03|S10||||||0|0|
 2027|0729|establishing regional climate reports.|S|2|0|0|0|27-0729|SB  0086|SB86||ENA||||||||0|S38|S38|1/6/2027 12:00:00 AM|02|12/21/2026|||0|03|S38||||||0|0|
 2027|0740|requiring the disclosure of the source of certain political donations in state elections. |H|1|0|1|0|27-0740|HB  0191|HB191||ELE|H36|H36|1/6/2027 12:00:00 AM|02||3/18/2027 12:00:00 AM||0||||||||0|02|H36||||||0|0|
 2027|0876|modifying the requirements for the issuance of gold star number plates to require payment of municipal permit fees only.|S|2|0|1|0|27-0876|SB  0185|SB185||MOT||||||||0|S16|S16|1/6/2027 12:00:00 AM|02|12/24/2026|||0|03|S16||||||0|0|

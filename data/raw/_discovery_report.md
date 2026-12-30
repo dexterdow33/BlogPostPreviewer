@@ -1,6 +1,6 @@
 # NH dynamicdatadump discovery report
 
-Generated 2026-12-29T09:36:40+00:00
+Generated 2026-12-30T09:20:29+00:00
 
 ## Directory index
 
@@ -9,15 +9,57 @@ Generated 2026-12-29T09:36:40+00:00
 - /misc/General%20Court%20Harassment%20Policy%20and%20Addendum-1%202020.pdf
 - /misc/State House Complex Public Conduct Policy 2023.pdf
 
-_Files last pulled from the General Court: 2026-12-29T09:36:40+00:00._
+_Files last pulled from the General Court: 2026-12-30T09:20:29+00:00._
 
 ## LSRs.txt
 
 one row per legislative service request / bill in the current session
 
-- bytes: 93,932; rows: 413; sha256: b9e882c740644f9f
-- field-count histogram: 39: 413
+- bytes: 97,589; rows: 430; sha256: 566a6cc3df30b49f
+- field-count histogram: 39: 430
 
+
+```
+[0]=2027
+[1]=0249
+[2]=urging the United States Congress to authorize and direct the issuance of the Armed Forces Expeditionary Medal to veterans who served in Hon
+[3]=S
+[4]=16
+[5]=0
+[6]=0
+[7]=0
+[8]=27-0249
+[9]=SCR 0001
+[10]=SCR1
+[11]=
+[12]=MIL
+[13]=
+[14]=
+[15]=
+[16]=
+[17]=
+[18]=
+[19]=
+[20]=0
+[21]=S06
+[22]=S06
+[23]=1/6/2027 12:00:00 AM
+[24]=02
+[25]=12/29/2026
+[26]=
+[27]=
+[28]=0
+[29]=03
+[30]=S06
+[31]=
+[32]=
+[33]=
+[34]=
+[35]=
+[36]=0
+[37]=0
+[38]=
+```
 
 ```
 [0]=2027
@@ -61,54 +103,12 @@ one row per legislative service request / bill in the current session
 [38]=
 ```
 
-```
-[0]=2027
-[1]=0304
-[2]=relative to appeals of suspensions or revocations of hotel operator licenses.
-[3]=S
-[4]=2
-[5]=0
-[6]=0
-[7]=0
-[8]=27-0304
-[9]=SB  0025
-[10]=SB25
-[11]=
-[12]=TAS
-[13]=
-[14]=
-[15]=
-[16]=
-[17]=
-[18]=
-[19]=
-[20]=0
-[21]=S06
-[22]=S06
-[23]=1/6/2027 12:00:00 AM
-[24]=02
-[25]=12/09/2026
-[26]=
-[27]=
-[28]=0
-[29]=03
-[30]=S06
-[31]=
-[32]=
-[33]=
-[34]=
-[35]=
-[36]=0
-[37]=0
-[38]=
-```
-
 ## LsrsOnly.txt
 
 sponsor rows with bill-page document id and title
 
-- bytes: 594,299; rows: 4,451; sha256: 8dce7fce2b32c661
-- field-count histogram: 8: 4398, 1: 53
+- bytes: 655,257; rows: 4,873; sha256: b1099e97f7b9447a
+- field-count histogram: 8: 4819, 1: 54
 
 
 ```
@@ -137,8 +137,8 @@ sponsor rows with bill-page document id and title
 
 docket actions (one row per action)
 
-- bytes: 57,664; rows: 418; sha256: 1153fb3f1f13423b
-- field-count histogram: 7: 418
+- bytes: 65,634; rows: 477; sha256: b1404f63b284344c
+- field-count histogram: 7: 477
 
 
 ```
@@ -165,22 +165,22 @@ docket actions (one row per action)
 
 sponsors in sequence, with prime flag
 
-- bytes: 78,561; rows: 3,963; sha256: 87e48b96b3cb841a
-- field-count histogram: 5: 3963
+- bytes: 88,199; rows: 4,438; sha256: 6d33787b7805273b
+- field-count histogram: 5: 4438
 
 
 ```
 [0]=2027
-[1]=652
-[2]=7
+[1]=586
+[2]=6
 [3]=35
 [4]=0
 ```
 
 ```
 [0]=2027
-[1]=586
-[2]=6
+[1]=656
+[2]=2
 [3]=35
 [4]=0
 ```
@@ -313,62 +313,62 @@ committee codes and names
 
 ## Parse: LSRs.txt
 
-{"lines": 413, "records": 413, "expected_fields": 39, "joined": 0, "irregular": 0}
+{"lines": 430, "records": 430, "expected_fields": 39, "joined": 0, "irregular": 0}
 
-Session years: {'2027': 413}
+Session years: {'2027': 430}
 
 
 ## Parse: LsrsOnly.txt
 
-{"lines": 4451, "records": 4398, "expected_fields": 8, "joined": 48, "irregular": 0}
+{"lines": 4873, "records": 4819, "expected_fields": 8, "joined": 49, "irregular": 0}
 
 
 ## Parse: Docket.txt
 
-{"lines": 418, "records": 418, "expected_fields": 7, "joined": 0, "irregular": 0}
+{"lines": 477, "records": 477, "expected_fields": 7, "joined": 0, "irregular": 0}
 
-Session years: {'2027': 418}
+Session years: {'2027': 477}
 
 
 ### Most common docket action patterns
 
 ```
     41  To Be Introduced <date> and Referred to Health and Human Services; SJ <n>
-    37  To Be Introduced <date> and Referred to Executive Departments and Administration; SJ <n>
+    39  To Be Introduced <date> and Referred to Executive Departments and Administration; SJ <n>
     32  To Be Introduced <date> and Referred to Energy and Natural Resources; SJ <n>
-    25  To Be Introduced <date> and Referred to Commerce; SJ <n>
-    24  To Be Introduced <date> and Referred to Judiciary; SJ <n>
+    29  To Be Introduced <date> and Referred to Commerce; SJ <n>
+    29  To Be Introduced <date> and Referred to Judiciary; SJ <n>
+    21  To Be Introduced <date> and Referred to Education; SJ <n>
+    20  To Be Introduced <date> and referred to Criminal Justice and Public Safety
     19  To Be Introduced <date> and referred to Judiciary
-    19  To Be Introduced <date> and Referred to Education; SJ <n>
+    18  To Be Introduced <date> and referred to Commerce and Consumer Affairs
     18  To Be Introduced <date> and Referred to Election Law and Municipal Affairs; SJ <n>
-    14  To Be Introduced <date> and referred to Commerce and Consumer Affairs
-    14  To Be Introduced <date> and referred to Criminal Justice and Public Safety
-    14  To Be Introduced <date> and Referred to Transportation; SJ <n>
-    13  To Be Introduced <date> and Referred to Ways and Means; SJ <n>
+    15  To Be Introduced <date> and Referred to Transportation; SJ <n>
+    14  To Be Introduced <date> and Referred to Ways and Means; SJ <n>
+    14  To Be Introduced <date> and referred to Health, Human Services and Elderly Affairs
     13  To Be Introduced <date> and Referred to Finance; SJ <n>
+    13  To Be Introduced <date> and referred to Municipal and County Government
+    12  To Be Introduced <date> and Referred to Housing and Childcare; SJ <n>
     12  To Be Introduced <date> and referred to Election Law
-    11  To Be Introduced <date> and Referred to Housing and Childcare; SJ <n>
-    11  To Be Introduced <date> and referred to Health, Human Services and Elderly Affairs
-    10  To Be Introduced <date> and referred to Executive Departments and Administration
-     9  To Be Introduced <date> and referred to Municipal and County Government
-     8  To Be Introduced <date> and referred to Education Policy and Administration
-     7  To Be Introduced <date> and referred to Ways and Means
-     7  To Be Introduced <date> and referred to Resources, Recreation and Development
+    12  To Be Introduced <date> and referred to Executive Departments and Administration
+    11  To Be Introduced <date> and referred to Ways and Means
+    11  To Be Introduced <date> and referred to Transportation
+    10  To Be Introduced <date> and referred to Resources, Recreation and Development
+    10  To Be Introduced <date> and referred to Education Policy and Administration
+     8  To Be Introduced <date> and referred to Housing
+     6  To Be Introduced <date> and referred to Science, Technology and Energy
      6  To Be Introduced <date> and referred to Environment and Agriculture
-     6  To Be Introduced <date> and referred to Transportation
      5  Introduced and Adopted VV <date> HJ <n> P. <n>
-     5  To Be Introduced <date> and referred to Housing
-     4  To Be Introduced <date> and referred to Science, Technology and Energy
+     5  To Be Introduced <date> and referred to Finance
+     4  To Be Introduced <date> and referred to Labor, Industrial and Rehabilitative Services
      4  Introduced and Adopted, VV; <date>; SJ <n>
      4  To Be Introduced <date> and referred to State-Federal Relations and Veterans Affairs
-     3  To Be Introduced <date> and referred to Labor, Industrial and Rehabilitative Services
      3  To Be Introduced <date> and referred to Public Works and Highways
      3  To Be Introduced <date> and Referred to Education Finance; SJ <n>
      3  To Be Introduced <date> and referred to Education Funding
-     3  To Be Introduced <date> and referred to Finance
+     3  To Be Introduced <date> and referred to Children and Family Law
+     3  To Be Introduced <date> and referred to Legislative Administration
      2  To Be Introduced <date> and referred to Fish and Game and Marine Resources
-     2  To Be Introduced <date> and referred to Children and Family Law
-     2  To Be Introduced <date> and referred to Legislative Administration
      1  Introduced, <date>; SJ <n>
      1  Sen. Abbas Moved to divide the Question with the First Vote on the proposed amendment to Senate Rule <n>-<n> and the Second Vote on the adop
      1  Proposed Amendment to Senate Rule <n>-<n>; Adopted; RC 15Y-8N, <date>; SJ <n>
@@ -379,7 +379,7 @@ Session years: {'2027': 418}
 
 ## Parse: LsrSponsors.txt
 
-{"lines": 3963, "records": 3963, "expected_fields": 5, "joined": 0, "irregular": 0}
+{"lines": 4438, "records": 4438, "expected_fields": 5, "joined": 0, "irregular": 0}
 
 
 ## Parse: RollCallSummary.txt
@@ -392,7 +392,7 @@ Session years: {'2027': 418}
 Distinct vote values: {'Nay': 8, 'Yea': 15, '': 1}
 
 
-## Emitted data/nh_bills_2027.json: 414 bills; {"in_committee": 404, "passed_chamber": 9, "unknown": 1}
+## Emitted data/nh_bills_2027.json: 473 bills; {"in_committee": 463, "passed_chamber": 9, "unknown": 1}
 
 
 ## Archived nh_bills_2025.json: not in the current dump; saved copy as of 2026-12-15 kept.
