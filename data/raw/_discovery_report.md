@@ -1,6 +1,6 @@
 # NH dynamicdatadump discovery report
 
-Generated 2026-12-30T09:20:29+00:00
+Generated 2026-12-31T09:26:57+00:00
 
 ## Directory index
 
@@ -9,14 +9,14 @@ Generated 2026-12-30T09:20:29+00:00
 - /misc/General%20Court%20Harassment%20Policy%20and%20Addendum-1%202020.pdf
 - /misc/State House Complex Public Conduct Policy 2023.pdf
 
-_Files last pulled from the General Court: 2026-12-30T09:20:29+00:00._
+_Files last pulled from the General Court: 2026-12-31T09:26:57+00:00._
 
 ## LSRs.txt
 
 one row per legislative service request / bill in the current session
 
-- bytes: 97,589; rows: 430; sha256: 566a6cc3df30b49f
-- field-count histogram: 39: 430
+- bytes: 118,595; rows: 526; sha256: 7da71a427f365a5e
+- field-count histogram: 39: 526
 
 
 ```
@@ -107,8 +107,8 @@ one row per legislative service request / bill in the current session
 
 sponsor rows with bill-page document id and title
 
-- bytes: 655,257; rows: 4,873; sha256: b1099e97f7b9447a
-- field-count histogram: 8: 4819, 1: 54
+- bytes: 708,149; rows: 5,268; sha256: d8a38b968a7cb0be
+- field-count histogram: 8: 5213, 1: 55
 
 
 ```
@@ -124,7 +124,7 @@ sponsor rows with bill-page document id and title
 
 ```
 [0]=27-0002
-[1]=904
+[1]=6966
 [2]=2
 [3]=2027
 [4]=Sponsor
@@ -137,8 +137,8 @@ sponsor rows with bill-page document id and title
 
 docket actions (one row per action)
 
-- bytes: 65,634; rows: 477; sha256: b1404f63b284344c
-- field-count histogram: 7: 477
+- bytes: 72,830; rows: 531; sha256: 6a8bf88bee312109
+- field-count histogram: 7: 531
 
 
 ```
@@ -165,9 +165,17 @@ docket actions (one row per action)
 
 sponsors in sequence, with prime flag
 
-- bytes: 88,199; rows: 4,438; sha256: 6d33787b7805273b
-- field-count histogram: 5: 4438
+- bytes: 97,320; rows: 4,888; sha256: c7d9d84ba8612a75
+- field-count histogram: 5: 4888
 
+
+```
+[0]=2027
+[1]=652
+[2]=7
+[3]=35
+[4]=0
+```
 
 ```
 [0]=2027
@@ -177,19 +185,11 @@ sponsors in sequence, with prime flag
 [4]=0
 ```
 
-```
-[0]=2027
-[1]=656
-[2]=2
-[3]=35
-[4]=0
-```
-
 ## legislators.txt
 
 legislator roster
 
-- bytes: 45,162; rows: 424; sha256: 3a30c6c4d6344a6b
+- bytes: 45,163; rows: 424; sha256: b77f5839dd6541ac
 - field-count histogram: 15: 424
 
 
@@ -313,56 +313,56 @@ committee codes and names
 
 ## Parse: LSRs.txt
 
-{"lines": 430, "records": 430, "expected_fields": 39, "joined": 0, "irregular": 0}
+{"lines": 526, "records": 526, "expected_fields": 39, "joined": 0, "irregular": 0}
 
-Session years: {'2027': 430}
+Session years: {'2027': 526}
 
 
 ## Parse: LsrsOnly.txt
 
-{"lines": 4873, "records": 4819, "expected_fields": 8, "joined": 49, "irregular": 0}
+{"lines": 5268, "records": 5213, "expected_fields": 8, "joined": 50, "irregular": 0}
 
 
 ## Parse: Docket.txt
 
-{"lines": 477, "records": 477, "expected_fields": 7, "joined": 0, "irregular": 0}
+{"lines": 531, "records": 531, "expected_fields": 7, "joined": 0, "irregular": 0}
 
-Session years: {'2027': 477}
+Session years: {'2027': 531}
 
 
 ### Most common docket action patterns
 
 ```
-    41  To Be Introduced <date> and Referred to Health and Human Services; SJ <n>
-    39  To Be Introduced <date> and Referred to Executive Departments and Administration; SJ <n>
-    32  To Be Introduced <date> and Referred to Energy and Natural Resources; SJ <n>
-    29  To Be Introduced <date> and Referred to Commerce; SJ <n>
-    29  To Be Introduced <date> and Referred to Judiciary; SJ <n>
-    21  To Be Introduced <date> and Referred to Education; SJ <n>
-    20  To Be Introduced <date> and referred to Criminal Justice and Public Safety
+    46  To Be Introduced <date> and Referred to Health and Human Services; SJ <n>
+    42  To Be Introduced <date> and Referred to Judiciary; SJ <n>
+    40  To Be Introduced <date> and Referred to Executive Departments and Administration; SJ <n>
+    33  To Be Introduced <date> and Referred to Energy and Natural Resources; SJ <n>
+    30  To Be Introduced <date> and Referred to Commerce; SJ <n>
+    28  To Be Introduced <date> and Referred to Education; SJ <n>
+    21  To Be Introduced <date> and referred to Criminal Justice and Public Safety
+    20  To Be Introduced <date> and Referred to Election Law and Municipal Affairs; SJ <n>
     19  To Be Introduced <date> and referred to Judiciary
     18  To Be Introduced <date> and referred to Commerce and Consumer Affairs
-    18  To Be Introduced <date> and Referred to Election Law and Municipal Affairs; SJ <n>
+    15  To Be Introduced <date> and Referred to Ways and Means; SJ <n>
+    15  To Be Introduced <date> and referred to Municipal and County Government
     15  To Be Introduced <date> and Referred to Transportation; SJ <n>
-    14  To Be Introduced <date> and Referred to Ways and Means; SJ <n>
+    14  To Be Introduced <date> and referred to Election Law
     14  To Be Introduced <date> and referred to Health, Human Services and Elderly Affairs
+    13  To Be Introduced <date> and referred to Housing
+    13  To Be Introduced <date> and Referred to Housing and Childcare; SJ <n>
     13  To Be Introduced <date> and Referred to Finance; SJ <n>
-    13  To Be Introduced <date> and referred to Municipal and County Government
-    12  To Be Introduced <date> and Referred to Housing and Childcare; SJ <n>
-    12  To Be Introduced <date> and referred to Election Law
-    12  To Be Introduced <date> and referred to Executive Departments and Administration
-    11  To Be Introduced <date> and referred to Ways and Means
-    11  To Be Introduced <date> and referred to Transportation
-    10  To Be Introduced <date> and referred to Resources, Recreation and Development
-    10  To Be Introduced <date> and referred to Education Policy and Administration
-     8  To Be Introduced <date> and referred to Housing
+    13  To Be Introduced <date> and referred to Executive Departments and Administration
+    12  To Be Introduced <date> and referred to Ways and Means
+    12  To Be Introduced <date> and referred to Education Policy and Administration
+    12  To Be Introduced <date> and referred to Transportation
+    11  To Be Introduced <date> and referred to Resources, Recreation and Development
+     9  To Be Introduced <date> and referred to Environment and Agriculture
+     6  To Be Introduced <date> and referred to Labor, Industrial and Rehabilitative Services
      6  To Be Introduced <date> and referred to Science, Technology and Energy
-     6  To Be Introduced <date> and referred to Environment and Agriculture
      5  Introduced and Adopted VV <date> HJ <n> P. <n>
+     5  To Be Introduced <date> and referred to State-Federal Relations and Veterans Affairs
      5  To Be Introduced <date> and referred to Finance
-     4  To Be Introduced <date> and referred to Labor, Industrial and Rehabilitative Services
      4  Introduced and Adopted, VV; <date>; SJ <n>
-     4  To Be Introduced <date> and referred to State-Federal Relations and Veterans Affairs
      3  To Be Introduced <date> and referred to Public Works and Highways
      3  To Be Introduced <date> and Referred to Education Finance; SJ <n>
      3  To Be Introduced <date> and referred to Education Funding
@@ -379,7 +379,7 @@ Session years: {'2027': 477}
 
 ## Parse: LsrSponsors.txt
 
-{"lines": 4438, "records": 4438, "expected_fields": 5, "joined": 0, "irregular": 0}
+{"lines": 4888, "records": 4888, "expected_fields": 5, "joined": 0, "irregular": 0}
 
 
 ## Parse: RollCallSummary.txt
@@ -392,7 +392,7 @@ Session years: {'2027': 477}
 Distinct vote values: {'Nay': 8, 'Yea': 15, '': 1}
 
 
-## Emitted data/nh_bills_2027.json: 473 bills; {"in_committee": 463, "passed_chamber": 9, "unknown": 1}
+## Emitted data/nh_bills_2027.json: 527 bills; {"in_committee": 517, "passed_chamber": 9, "unknown": 1}
 
 
 ## Archived nh_bills_2025.json: not in the current dump; saved copy as of 2026-12-15 kept.

@@ -117,7 +117,7 @@
 11663|Beaulieu|Suzanne|A|H|3076|6|3|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Suzanne.Beaulieu@gc.nh.gov
 11666|Buckley|Michele|M|H|2060|6|6|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Michele.Buckley@gc.nh.gov
 11669|Mahoney|Jim|E|H|4045|6|7|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Jim.Mahoney@gc.nh.gov
-11679|Fox|Rob||H|2047|6|17|D|250 Harrison Street||Manchester|NH|03104-3741|Rob.Fox@gc.nh.gov
+11679|Fox|Rob|C|H|2047|6|17|D|250 Harrison Street||Manchester|NH|03104-3741|Rob.Fox@gc.nh.gov
 11680|Parr|Sean||H|2027|6|17|D|244 Sagamore Street||Manchester|NH|03104-3305|Sean.Parr@gc.nh.gov
 11682|Simonds|Chrissy|L|H|3032|6|19|D|119 Almond Street||Manchester|NH|03102-5134|Chrissy.Simonds@gc.nh.gov
 11683|Martineau|Pauline|D|H|2101|6|20|D|State House-House Member Mail|107 North Main Street|Concord|NH|03301|Pauline.Martineau@gc.nh.gov
